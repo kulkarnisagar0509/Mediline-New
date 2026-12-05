@@ -1,0 +1,1094 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mediline Brand Identity Guidelines</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+@page { size: 297mm 210mm; margin: 0; }
+:root{
+  --blue:#0068B5; --deep:#004B8D; --green:#6BCB2D; --sky:#29A8E0; --fresh:#8EDB4F; --forest:#4DAA1A;
+  --teal:#00886A; --ink:#1F2D3D; --slate:#435060; --muted:#8A97A8; --mist:#EEF5FB; --line:#E1E9F1;
+  --grad:linear-gradient(90deg,#0068B5 0%,#2A93C9 45%,#6BCB2D 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+body{font-family:'Source Sans 3',sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:9.5pt;line-height:1.5}
+h1,h2,h3,h4,.lx{font-family:'Lexend',sans-serif}
+img{display:block}
+.page{width:297mm;height:210mm;position:relative;overflow:hidden;page-break-after:always;break-after:page;background:#fff}
+.page:last-child{page-break-after:auto;break-after:auto}
+/* chrome */
+.hdr{position:absolute;top:11mm;left:16mm;right:16mm;height:9mm;display:flex;justify-content:space-between;align-items:center}
+.hdr img{height:8.5mm}
+.hdr .sec{font:500 6.5pt 'Lexend';letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.hdr .sec b{color:var(--blue);font-weight:600;margin-right:2mm}
+.ftr{position:absolute;bottom:8mm;left:16mm;right:16mm;display:flex;justify-content:space-between;align-items:center;border-top:.25mm solid var(--line);padding-top:2.4mm;font:400 6.5pt 'Lexend';letter-spacing:.08em;color:var(--muted)}
+.ftr .pn{color:var(--ink);font-weight:600}
+.bar{position:absolute;left:0;right:0;bottom:0;height:1.6mm;background:var(--grad)}
+.body{position:absolute;top:27mm;left:16mm;right:16mm;bottom:19mm}
+.eyebrow{font:600 6.8pt 'Lexend';letter-spacing:.22em;text-transform:uppercase;color:var(--teal);margin-bottom:2mm}
+.title{font:600 22pt/1.1 'Lexend';color:var(--ink);letter-spacing:-.01em}
+.rule{width:18mm;height:.9mm;border-radius:1mm;background:var(--grad);margin:4mm 0 5mm}
+.lead{font-size:11pt;line-height:1.55;color:var(--slate)}
+p{color:var(--slate)}
+.small{font-size:8pt;line-height:1.45;color:var(--slate)}
+.cap{font:500 6.3pt 'Lexend';letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.tag{display:inline-block;font:600 5.6pt 'Lexend';letter-spacing:.14em;text-transform:uppercase;padding:.9mm 2mm;border-radius:5mm}
+.tag.sup{background:#E3F1FB;color:var(--deep)}
+.tag.der{background:#E8F7DC;color:#3B8714}
+.tag.pro{background:#FFF1D6;color:#8A5A00}
+ul.list{list-style:none}
+ul.list li{position:relative;padding-left:5mm;margin-bottom:2mm;color:var(--slate)}
+ul.list li:before{content:"";position:absolute;left:0;top:1.9mm;width:2mm;height:2mm;border-radius:.6mm;background:var(--grad)}
+ul.list li b{color:var(--ink);font-weight:700}
+.grid{display:grid;gap:5mm}
+.card{background:var(--mist);border-radius:3mm}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:12mm;height:100%}
+.chk li:before{content:"✓";background:none;color:var(--forest);font-weight:700;top:0;font-size:10pt;width:auto;height:auto}
+.crs li:before{content:"✕";background:none;color:#D64545;font-weight:700;top:0;font-size:9pt;width:auto;height:auto}
+.icon{width:100%;height:100%}
+.sh{box-shadow:0 1.2mm 3mm rgba(31,45,61,.10),0 6mm 14mm rgba(31,45,61,.12)}
+.num{font:600 7pt 'Lexend';color:#fff;background:var(--blue);width:5mm;height:5mm;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex:none}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0068B5"/><stop offset="1" stop-color="#6BCB2D"/></linearGradient>
+  </defs>
+  <!-- rounded plus -->
+  <symbol id="plus" viewBox="0 0 100 100"><path d="M38 2H62A8 8 0 0 1 70 10V30H90A8 8 0 0 1 98 38V62A8 8 0 0 1 90 70H70V90A8 8 0 0 1 62 98H38A8 8 0 0 1 30 90V70H10A8 8 0 0 1 2 62V38A8 8 0 0 1 10 30H30V10A8 8 0 0 1 38 2Z"/></symbol>
+  <!-- icons: 24 grid, stroke -->
+  <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2" stroke="currentColor"/><path d="M3.5 19.5c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5" stroke="currentColor"/><path d="M15.5 5.2a3 3 0 0 1 0 5.6M17.5 14.8c1.6.7 2.6 2.3 3 4.7" stroke="var(--ac,#6BCB2D)"/></g></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5" stroke="currentColor"/><path d="M3.5 9.5h17M8 3v4M16 3v4" stroke="currentColor"/><path d="M8.5 14.5l2.2 2.2 4.6-4.6" stroke="var(--ac,#6BCB2D)"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z" stroke="currentColor"/><path d="M8.8 12.2l2.2 2.2 4.3-4.3" stroke="var(--ac,#6BCB2D)"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5" stroke="currentColor"/><path d="M12 7.5V12l3 2" stroke="var(--ac,#6BCB2D)"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" stroke="currentColor"/><circle cx="12" cy="10" r="2.4" stroke="var(--ac,#6BCB2D)"/></g></symbol>
+  <symbol id="i-pill" viewBox="0 0 24 24"><g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.8" y="8.2" width="18.4" height="7.6" rx="3.8" transform="rotate(-40 12 12)" stroke="currentColor"/><path d="M9.5 9.1l5 5.8" stroke="var(--ac,#6BCB2D)" transform="rotate(-40 12 12) rotate(40 12 12)"/></g></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19.5s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 7.5 2.5c0 5.6-7.5 10-7.5 10z" stroke="currentColor"/><path d="M8.2 12h2l1.2-2 1.8 4 1.1-2h1.6" stroke="var(--ac,#6BCB2D)"/></g></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4.5" width="14" height="16.5" rx="2.2" stroke="currentColor"/><path d="M9 4.5V3.5h6v1" stroke="currentColor"/><path d="M8.5 11h7M8.5 14.5h7M8.5 18h4" stroke="var(--ac,#6BCB2D)"/></g></symbol>
+  <symbol id="i-steth" viewBox="0 0 24 24"><g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5v5a4 4 0 0 0 8 0v-5" stroke="currentColor"/><path d="M10 12.5v2.5a4.5 4.5 0 0 0 9 0v-2" stroke="currentColor"/><circle cx="19" cy="11" r="2" stroke="var(--ac,#6BCB2D)"/></g></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5L12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z" stroke="currentColor"/><path d="M12 11v6M9 14h6" stroke="var(--ac,#6BCB2D)"/></g></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 3.5V17h0A1.5 1.5 0 0 1 4 15.5z" stroke="currentColor"/><path d="M8.5 9.5h7M8.5 12.5h4.5" stroke="var(--ac,#6BCB2D)"/></g></symbol>
+  <symbol id="i-badge" viewBox="0 0 24 24"><g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="5" width="15" height="16" rx="2.2" stroke="currentColor"/><path d="M9.5 5V3h5v2" stroke="currentColor"/><circle cx="12" cy="11" r="2.3" stroke="var(--ac,#6BCB2D)"/><path d="M8.5 17.5c.6-1.7 1.9-2.6 3.5-2.6s2.9.9 3.5 2.6" stroke="var(--ac,#6BCB2D)"/></g></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2" stroke="currentColor"/><path d="M4 7l8 6 8-6" stroke="var(--ac,#6BCB2D)"/></g></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5" stroke="currentColor"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.5 5.2 3.5 8.5s-1.1 6.1-3.5 8.5c-2.4-2.4-3.5-5.2-3.5-8.5s1.1-6.1 3.5-8.5z" stroke="var(--ac,#6BCB2D)"/></g></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor"/></g></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14" stroke="currentColor"/></g></symbol>
+</svg>
+
+<!-- ============ 01 COVER ============ -->
+<section class="page" style="background:#fff">
+  <div style="position:absolute;right:0;top:0;bottom:0;width:118mm;background:url(img/hero.jpg) 46% center/cover"></div>
+  <div style="position:absolute;right:0;top:0;bottom:0;width:118mm;background:linear-gradient(180deg,rgba(0,75,141,0) 55%,rgba(0,75,141,.55) 100%)"></div>
+  <div style="position:absolute;right:0;bottom:0;width:118mm;height:3.2mm;background:var(--grad)"></div>
+  <div style="position:absolute;left:0;top:0;bottom:0;width:4mm;background:linear-gradient(180deg,#0068B5,#6BCB2D)"></div>
+  <div style="position:absolute;left:20mm;top:16mm" class="cap">Brand Identity Guidelines &nbsp;·&nbsp; Edition 1.0 &nbsp;·&nbsp; 2026</div>
+  <img src="img/logo-primary.png" style="position:absolute;left:19mm;top:56mm;width:142mm">
+  <div style="position:absolute;left:20mm;bottom:40mm">
+    <div class="eyebrow" style="margin-bottom:3mm">Brand Manual</div>
+    <div class="lx" style="font-size:34pt;font-weight:600;line-height:1.02;letter-spacing:-.02em;color:var(--ink)">Brand Identity<br><span style="color:var(--blue)">Guidelines</span></div>
+  </div>
+  <div style="position:absolute;left:20mm;bottom:15mm;right:136mm;display:flex;justify-content:space-between;border-top:.25mm solid var(--line);padding-top:3mm" class="cap"><span>Mediline Healthcare Solutions Inc.</span><span>mediline.ca</span></div>
+  <div style="position:absolute;right:12mm;bottom:12mm;color:#fff;text-align:right" class="lx"><div style="font-size:6.5pt;letter-spacing:.24em;opacity:.85">CARE BEYOND TOMORROW</div></div>
+</section>
+
+<!-- ============ 02 CONTENTS ============ -->
+<section class="page">
+  <div style="position:absolute;left:0;top:0;bottom:0;width:100mm;background:var(--ink);overflow:hidden">
+    <svg style="position:absolute;right:-38mm;bottom:-30mm;width:120mm;height:120mm;fill:none;stroke:rgba(255,255,255,.07);stroke-width:.5"><use href="#plus"/></svg>
+    <svg style="position:absolute;right:-18mm;bottom:-10mm;width:80mm;height:80mm;fill:none;stroke:rgba(107,203,45,.25);stroke-width:.6"><use href="#plus"/></svg>
+    <img src="img/logo-reverse.png" style="position:absolute;left:16mm;top:14mm;width:44mm">
+    <div style="position:absolute;left:16mm;top:70mm">
+      <div class="eyebrow" style="color:var(--fresh)">Inside this manual</div>
+      <div class="lx" style="font-size:30pt;font-weight:600;color:#fff;line-height:1.05">Contents</div>
+      <div class="rule"></div>
+      <p style="color:rgba(255,255,255,.72);width:66mm;font-size:9pt">A practical reference for everyone who represents Mediline — staff, designers, developers, printers and partners.</p>
+    </div>
+  </div>
+  <div style="position:absolute;left:116mm;right:16mm;top:24mm;bottom:20mm;display:grid;grid-template-columns:1fr 1fr;column-gap:12mm;align-content:start">
+    <style>.toc{border-bottom:.25mm solid var(--line);padding:4.2mm 0 4.2mm;display:grid;grid-template-columns:11mm 1fr auto;align-items:baseline}.toc .n{font:600 13pt 'Lexend';color:var(--blue)}.toc h4{font:600 10.5pt 'Lexend';color:var(--ink)}.toc span{display:block;font-size:7.8pt;color:var(--muted);margin-top:.6mm}.toc .p{font:500 8pt 'Lexend';color:var(--slate)}</style>
+    <div class="toc"><div class="n">01</div><div><h4>Brand Foundation</h4><span>Introduction · Concept</span></div><div class="p">03</div></div>
+    <div class="toc"><div class="n">05</div><div><h4>Logo Usage</h4><span>Correct use · Incorrect use</span></div><div class="p">14</div></div>
+    <div class="toc"><div class="n">02</div><div><h4>The Logo</h4><span>Unit · Variations · Clear space · Sizing</span></div><div class="p">05</div></div>
+    <div class="toc"><div class="n">06</div><div><h4>Visual Language</h4><span>Graphic elements · Icons · Photography</span></div><div class="p">16</div></div>
+    <div class="toc"><div class="n">03</div><div><h4>Colour</h4><span>Primary · Secondary · Usage</span></div><div class="p">09</div></div>
+    <div class="toc"><div class="n">07</div><div><h4>Applications</h4><span>Stationery · Digital · Marketing · Practice</span></div><div class="p">19</div></div>
+    <div class="toc"><div class="n">04</div><div><h4>Typography</h4><span>Typefaces · Hierarchy</span></div><div class="p">12</div></div>
+    <div class="toc"><div class="n">08</div><div><h4>Guidelines &amp; Assets</h4><span>Usage rules · Download</span></div><div class="p">25</div></div>
+  </div>
+  <div class="ftr" style="left:116mm"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">02</span></div>
+</section>
+
+<!-- ============ 03 INTRODUCTION ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>01</b>Brand Foundation</div></div>
+  <div class="body" style="display:grid;grid-template-columns:118mm 1fr;gap:12mm">
+    <div>
+      <div class="eyebrow">Brand Introduction</div>
+      <div class="title">Healthcare staffing built around your facility’s needs</div>
+      <div class="rule"></div>
+      <p class="lead" style="margin-bottom:4mm">Mediline Healthcare Solutions is a Canada-wide healthcare staffing partner for long-term care homes, retirement residences and hospitals — placing vetted, credential-checked professionals on a temporary, permanent or contract basis.</p>
+      <p style="margin-bottom:5mm">The Mediline identity has one job: to make a facility leader feel, at a glance, that their floors are in safe hands. Every expression of the brand should feel <b style="color:var(--ink)">clinical enough to trust, and human enough to care.</b></p>
+      <div class="cap" style="margin-bottom:2.5mm">Brand personality</div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2.5mm">
+        <div class="card" style="padding:3mm"><div class="lx" style="font-weight:600;font-size:9pt;color:var(--blue)">Reliable</div><div class="small" style="font-size:7.3pt">No shift goes unfilled</div></div>
+        <div class="card" style="padding:3mm"><div class="lx" style="font-weight:600;font-size:9pt;color:var(--blue)">Compassionate</div><div class="small" style="font-size:7.3pt">Residents treated like family</div></div>
+        <div class="card" style="padding:3mm"><div class="lx" style="font-weight:600;font-size:9pt;color:var(--blue)">Vetted</div><div class="small" style="font-size:7.3pt">Inspector-ready compliance</div></div>
+        <div class="card" style="padding:3mm"><div class="lx" style="font-weight:600;font-size:9pt;color:var(--blue)">Direct</div><div class="small" style="font-size:7.3pt">A real coordinator, never a call centre</div></div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-rows:auto auto auto;gap:4mm;align-content:start;padding-top:1mm">
+      <div style="border-left:1mm solid var(--blue);padding:1mm 0 1mm 5mm">
+        <div class="cap" style="color:var(--blue)">Our Mission</div>
+        <p style="font-size:9.5pt;margin-top:1.2mm">To keep Canadian care facilities fully staffed with qualified, compassionate professionals — so no shift goes unfilled and every resident receives consistent, dignified care.</p>
+      </div>
+      <div style="border-left:1mm solid var(--sky);padding:1mm 0 1mm 5mm">
+        <div class="cap" style="color:#1C8EC2">Our Vision</div>
+        <p style="font-size:9.5pt;margin-top:1.2mm">A healthcare system where no care home loses sleep over tomorrow’s schedule — where reliable staffing is a solved problem, not a daily scramble.</p>
+      </div>
+      <div style="border-left:1mm solid var(--green);padding:1mm 0 1mm 5mm">
+        <div class="cap" style="color:var(--forest)">Our Values</div>
+        <p style="font-size:9.5pt;margin-top:1.2mm">Reliability, integrity, and genuine care guide everything we do. We treat your facility like our own and your residents like family.</p>
+      </div>
+      <div class="card" style="padding:4mm 5mm;margin-top:1mm;background:var(--ink)">
+        <div class="cap" style="color:var(--fresh)">Who we serve</div>
+        <p style="color:rgba(255,255,255,.8);font-size:8.6pt;margin-top:1mm">Directors of care, administrators and operators of long-term care homes, retirement residences and hospitals — and the nurses, PSWs and support workers who represent Mediline on the floor.</p>
+      </div>
+    </div>
+  </div>
+  <div style="position:absolute;left:16mm;right:16mm;bottom:21mm">
+    <div class="cap" style="margin-bottom:2.5mm">What we provide</div>
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3mm">
+      <div style="border:.25mm solid var(--line);border-radius:3mm;padding:3.5mm;display:flex;gap:2.5mm;align-items:center"><svg style="width:8mm;height:8mm;flex:none;color:var(--blue)"><use href="#i-pill"/></svg><div class="lx" style="font-size:8pt;font-weight:600;line-height:1.2">Medication Management</div></div>
+      <div style="border:.25mm solid var(--line);border-radius:3mm;padding:3.5mm;display:flex;gap:2.5mm;align-items:center"><svg style="width:8mm;height:8mm;flex:none;color:var(--blue)"><use href="#i-home"/></svg><div class="lx" style="font-size:8pt;font-weight:600;line-height:1.2">Post Hospital Care</div></div>
+      <div style="border:.25mm solid var(--line);border-radius:3mm;padding:3.5mm;display:flex;gap:2.5mm;align-items:center"><svg style="width:8mm;height:8mm;flex:none;color:var(--blue)"><use href="#i-steth"/></svg><div class="lx" style="font-size:8pt;font-weight:600;line-height:1.2">Nursing Services</div></div>
+      <div style="border:.25mm solid var(--line);border-radius:3mm;padding:3.5mm;display:flex;gap:2.5mm;align-items:center"><svg style="width:8mm;height:8mm;flex:none;color:var(--blue)"><use href="#i-heart"/></svg><div class="lx" style="font-size:8pt;font-weight:600;line-height:1.2">Personal Care</div></div>
+      <div style="border:.25mm solid var(--line);border-radius:3mm;padding:3.5mm;display:flex;gap:2.5mm;align-items:center"><svg style="width:8mm;height:8mm;flex:none;color:var(--blue)"><use href="#i-clock"/></svg><div class="lx" style="font-size:8pt;font-weight:600;line-height:1.2">24/7 Care</div></div>
+    </div>
+    <p class="small" style="margin-top:2.5mm;font-size:7pt;color:var(--muted)">Placements: temporary · permanent · contract — single shifts to full rosters, anywhere in Canada. Content summarised from mediline.ca.</p>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">03</span></div>
+</section>
+
+<!-- ============ 04 CONCEPT ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>01</b>Brand Foundation</div></div>
+  <div class="body" style="display:grid;grid-template-columns:112mm 1fr;gap:14mm">
+    <div class="card" style="position:relative;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#F3F8FD 0%,#EEF7E8 100%)">
+      <svg style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:100mm;height:100mm;fill:none;stroke:rgba(0,104,181,.08);stroke-width:.35"><use href="#plus"/></svg>
+      <img src="img/symbol.png" style="width:66mm;position:relative">
+      <div class="cap" style="position:absolute;left:6mm;bottom:5mm">The Mediline Symbol</div>
+    </div>
+    <div>
+      <div class="eyebrow">Logo Concept Note</div>
+      <div class="title">Care, people and growth — in one mark</div>
+      <div class="rule"></div>
+      <p class="lead" style="margin-bottom:5mm">The Mediline symbol unites three ideas: the medical cross of clinical care, a human figure at its centre, and a living leaf that carries the mark beyond the clinic.</p>
+      <ul class="list">
+        <li><b>The cross</b> — a soft, rounded medical cross signals healthcare and clinical standards, without the coldness of a hard-edged hospital sign.</li>
+        <li><b>The human figure</b> — arms raised, formed by the negative space between the shapes. People are at the centre of everything Mediline does: the professional and the resident they serve.</li>
+        <li><b>The leaf</b> — growth, wellbeing and renewal. It echoes the tagline <i>Care Beyond Tomorrow</i>, and its blue-to-green shift carries through the “Mediline” wordmark.</li>
+        <li><b>Blue to green</b> — the transition moves from the trust and precision of clinical blue to the vitality of wellness green: from coverage today to care beyond tomorrow.</li>
+        <li><b>Rounded geometry</b> — generous curves and soft corners keep the identity approachable for residents, families and frontline staff alike.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">04</span></div>
+</section>
+
+<!-- ============ 05 LOGO UNIT ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>02</b>The Logo</div></div>
+  <div class="body">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end">
+      <div><div class="eyebrow">Logo Unit</div><div class="title">Anatomy of the primary logo</div></div>
+      <p class="small" style="width:92mm;text-align:right">Together these elements form the complete and official Mediline logo unit. They are supplied as one artwork and must never be redrawn, re-spaced or re-typeset.</p>
+    </div>
+    <div class="rule"></div>
+    <div class="card" style="position:relative;height:86mm;background:#fff;border:.25mm solid var(--line)">
+      <div style="position:absolute;left:39mm;top:12mm;width:187mm;height:58.4mm">
+        <img src="img/logo-primary.png" style="width:100%">
+        <style>.pin{position:absolute;display:flex;align-items:center;gap:1.5mm}.pin .num{box-shadow:0 0 0 1mm #fff}</style>
+        <div class="pin" style="left:-9mm;top:44%"><span class="num">1</span></div>
+        <div class="pin" style="left:calc(26.3% - 2.5mm);top:calc(100% + 1.5mm)"><span class="num" style="background:var(--slate)">2</span></div>
+        <div class="pin" style="left:31%;top:21%"><span class="num">3</span></div>
+        <div class="pin" style="right:-8mm;top:78.7%"><span class="num" style="background:var(--slate)">4</span></div>
+        <div class="pin" style="right:-8mm;top:92.5%"><span class="num" style="background:var(--teal)">5</span></div>
+        <div class="pin" style="right:-8mm;top:38%"><span class="num" style="background:var(--muted)">6</span></div>
+      </div>
+      <div class="cap" style="position:absolute;left:6mm;bottom:5mm">Primary logo · Horizontal lockup · Full colour</div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:4mm;margin-top:6mm">
+      <div><span class="num">1</span><div class="lx" style="font-weight:600;font-size:8.6pt;margin:1.5mm 0 .8mm">Symbol</div><div class="small" style="font-size:7.4pt">Cross, figure and leaf in a blue–green gradient.</div></div>
+      <div><span class="num" style="background:var(--slate)">2</span><div class="lx" style="font-weight:600;font-size:8.6pt;margin:1.5mm 0 .8mm">Divider</div><div class="small" style="font-size:7.4pt">A fine vertical rule separating symbol and type.</div></div>
+      <div><span class="num">3</span><div class="lx" style="font-weight:600;font-size:8.6pt;margin:1.5mm 0 .8mm">Wordmark</div><div class="small" style="font-size:7.4pt">“Mediline” in a bold geometric sans, shifting from blue to green.</div></div>
+      <div><span class="num" style="background:var(--slate)">4</span><div class="lx" style="font-weight:600;font-size:8.6pt;margin:1.5mm 0 .8mm">Descriptor</div><div class="small" style="font-size:7.4pt">HEALTHCARE SOLUTIONS — widely tracked, in slate.</div></div>
+      <div><span class="num" style="background:var(--teal)">5</span><div class="lx" style="font-weight:600;font-size:8.6pt;margin:1.5mm 0 .8mm">Tagline</div><div class="small" style="font-size:7.4pt">CARE BEYOND TOMORROW, framed by teal rules.</div></div>
+      <div><span class="num" style="background:var(--muted)">6</span><div class="lx" style="font-weight:600;font-size:8.6pt;margin:1.5mm 0 .8mm">Trademark</div><div class="small" style="font-size:7.4pt">™ is part of the artwork; never remove it.</div></div>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">05</span></div>
+</section>
+
+<!-- ============ 06 VARIATIONS ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>02</b>The Logo</div></div>
+  <div class="body">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end">
+      <div><div class="eyebrow">Logo Variations</div><div class="title">One identity, eight approved forms</div></div>
+      <div style="display:flex;gap:2mm;align-items:center"><span class="tag sup">Supplied</span><span class="tag der">Cropped from supplied art</span><span class="tag pro">Proposed</span></div>
+    </div>
+    <div class="rule"></div>
+    <style>.vt{border-radius:3mm;position:relative;height:56mm;display:flex;align-items:center;justify-content:center;border:.25mm solid var(--line)}.vt .lab{position:absolute;left:3.5mm;bottom:3mm;right:3.5mm;display:flex;justify-content:space-between;align-items:center}.vt .lab b{font:600 7.2pt 'Lexend';color:var(--ink)}.vt.dk .lab b{color:#fff}</style>
+    <div class="grid" style="grid-template-columns:repeat(4,1fr);gap:4.5mm">
+      <div class="vt"><img src="img/logo-primary.png" style="width:52mm;margin-top:-6mm"><div class="lab"><b>Primary</b><span class="tag sup">Supplied</span></div></div>
+      <div class="vt dk" style="background:var(--ink);border:0"><img src="img/logo-reverse.png" style="width:52mm;margin-top:-6mm"><div class="lab"><b>Reverse</b><span class="tag sup">Supplied</span></div></div>
+      <div class="vt dk" style="background:var(--blue);border:0"><img src="img/logo-mono-white.png" style="width:52mm;margin-top:-6mm"><div class="lab"><b>Mono white</b><span class="tag pro">Proposed</span></div></div>
+      <div class="vt"><img src="img/logo-mono-ink.png" style="width:52mm;margin-top:-6mm"><div class="lab"><b>Mono ink</b><span class="tag pro">Proposed</span></div></div>
+      <div class="vt"><img src="img/logo-stacked.png" style="width:30mm;margin-top:-6mm"><div class="lab"><b>Stacked</b><span class="tag pro">Proposed</span></div></div>
+      <div class="vt" style="background:var(--mist);border:0"><img src="img/wordmark.png" style="width:44mm;margin-top:-6mm"><div class="lab"><b>Wordmark</b><span class="tag der">Cropped</span></div></div>
+      <div class="vt"><img src="img/symbol.png" style="height:32mm;margin-top:-6mm"><div class="lab"><b>Symbol</b><span class="tag der">Cropped</span></div></div>
+      <div class="vt dk" style="background:var(--ink);border:0"><img src="img/symbol-reverse.png" style="height:32mm;margin-top:-6mm"><div class="lab"><b>Symbol reverse</b><span class="tag der">Cropped</span></div></div>
+    </div>
+    <p class="small" style="margin-top:4.5mm;width:240mm">Use the <b style="color:var(--ink)">Primary</b> logo wherever possible. Use <b style="color:var(--ink)">Reverse</b> on Ink or dark photography, and <b style="color:var(--ink)">Mono white</b> on brand blue or green. The <b style="color:var(--ink)">Symbol</b> is reserved for small or square spaces (favicons, app icons, social avatars) where the full logo is already established. Proposed variants are generated directly from the supplied artwork and should be approved by Mediline before external release.</p>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">06</span></div>
+</section>
+
+<!-- ============ 07 CLEAR SPACE & CONSTRUCTION ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>02</b>The Logo</div></div>
+  <div class="body" style="display:grid;grid-template-columns:1fr 84mm;gap:12mm">
+    <div>
+      <div class="eyebrow">Construction &amp; Clear Space</div>
+      <div class="title">Room to breathe</div>
+      <div class="rule"></div>
+      <div class="card" style="position:relative;height:118mm;background:#fff;border:.25mm solid var(--line);overflow:hidden">
+        <!-- grid backdrop -->
+        <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(0,104,181,.05) .2mm,transparent .2mm),linear-gradient(90deg,rgba(0,104,181,.05) .2mm,transparent .2mm);background-size:5mm 5mm"></div>
+        <div style="position:absolute;left:16.0mm;top:26.0mm;width:138.8mm;height:63.1mm;border:.3mm dashed var(--blue);background:rgba(0,104,181,.035)"></div>
+        <div style="position:absolute;left:30.4mm;top:40.4mm;width:110.0mm;height:34.3mm;border:.25mm solid rgba(31,45,61,.35)"></div>
+        <img src="img/logo-primary.png" style="position:absolute;left:30.4mm;top:40.4mm;width:110.0mm">
+        <style>.xm{position:absolute;background:rgba(107,203,45,.28);border:.2mm solid var(--green);display:flex;align-items:center;justify-content:center;font:600 7pt 'Lexend';color:#2F7A0E}</style>
+        <div class="xm" style="left:16.0mm;top:40.4mm;width:14.4mm;height:14.4mm">X</div>
+        <div class="xm" style="left:140.4mm;top:60.3mm;width:14.4mm;height:14.4mm">X</div>
+        <div class="xm" style="left:78.2mm;top:26.0mm;width:14.4mm;height:14.4mm">X</div>
+        <div class="xm" style="left:78.2mm;top:74.7mm;width:14.4mm;height:14.4mm">X</div>
+        <div class="cap" style="position:absolute;left:5mm;bottom:5mm">Exclusion zone = X on all sides · X = cap height of the “M”</div>
+      </div>
+    </div>
+    <div style="padding-top:20mm">
+      <div class="cap" style="margin-bottom:2mm;color:var(--blue)">Clear space</div>
+      <p style="margin-bottom:4mm">The unit <b style="color:var(--ink)">X</b> equals the cap height of the “M” in the wordmark (≈ 42% of total logo height). Keep a minimum of 1X clear on every side. No text, graphics, edges or image detail may enter this zone. In tight digital headers, ½X is the absolute minimum.</p>
+      <div class="cap" style="margin-bottom:2mm;color:var(--blue)">Proportions</div>
+      <table style="width:100%;border-collapse:collapse;font-size:8pt;margin-bottom:4mm">
+        <style>td{padding:1.6mm 0;border-bottom:.25mm solid var(--line);color:var(--slate)}td:last-child{text-align:right;color:var(--ink);font-weight:600}</style>
+        <tr><td>Horizontal logo ratio (W : H)</td><td>3.20 : 1</td></tr>
+        <tr><td>Symbol width ÷ logo width</td><td>≈ 25%</td></tr>
+        <tr><td>Symbol height ÷ logo height</td><td>100%</td></tr>
+        <tr><td>Stacked logo ratio (W : H)</td><td>1.25 : 1</td></tr>
+        <tr><td>Symbol ratio (W : H)</td><td>0.80 : 1</td></tr>
+      </table>
+      <div class="cap" style="margin-bottom:2mm;color:var(--blue)">Alignment</div>
+      <p class="small">The symbol always sits to the left of the divider, vertically spanning the full height of the type block. Scale the logo only proportionally, from a corner, with constrain-proportions enabled.</p>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">07</span></div>
+</section>
+
+<!-- ============ 08 MINIMUM SIZE ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>02</b>The Logo</div></div>
+  <div class="body">
+    <div class="eyebrow">Minimum Size &amp; Legibility</div>
+    <div class="title">Never smaller than this</div>
+    <div class="rule"></div>
+    <div style="display:grid;grid-template-columns:2.6fr 1fr 1fr;gap:5mm">
+      <div class="card" style="background:#fff;border:.25mm solid var(--line);height:84mm;display:flex;flex-direction:column;justify-content:center;padding:0 7mm">
+        <div class="cap" style="color:var(--blue);margin-bottom:8mm">Shown at actual size (print)</div>
+        <div style="display:flex;align-items:flex-end;justify-content:space-between">
+          <div><img src="img/logo-primary.png" style="width:52mm"><div class="cap" style="margin-top:3mm;color:var(--forest)">52 mm · comfortable</div></div>
+          <div><img src="img/logo-primary.png" style="width:40mm"><div class="cap" style="margin-top:3mm;color:var(--ink)">40 mm · minimum</div></div>
+          <div><img src="img/logo-primary.png" style="width:24mm"><div class="cap" style="margin-top:3mm;color:#D64545;white-space:nowrap">24 mm · too small</div></div>
+        </div>
+      </div>
+      <div class="card" style="padding:6mm;height:84mm;position:relative;display:flex;flex-direction:column;justify-content:space-between">
+        <div class="cap" style="color:var(--blue)">Primary logo</div>
+        <div style="display:flex;align-items:flex-end;justify-content:center;height:24mm;margin:3mm 0"><img src="img/logo-primary.png" style="width:40mm"></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm;border-top:.25mm solid #D5E2EE;padding-top:3mm">
+          <div><div class="lx" style="font-size:15pt;font-weight:600;color:var(--ink)">40 mm</div><div class="small">min. print width</div></div>
+          <div><div class="lx" style="font-size:15pt;font-weight:600;color:var(--ink)">240 px</div><div class="small">min. screen width</div></div>
+        </div>
+      </div>
+      <div class="card" style="padding:6mm;height:84mm;display:flex;flex-direction:column;justify-content:space-between">
+        <div class="cap" style="color:var(--blue)">Symbol</div>
+        <div style="display:flex;align-items:flex-end;justify-content:center;height:24mm;margin:3mm 0;gap:5mm"><img src="img/symbol.png" style="height:12mm"><img src="img/symbol.png" style="height:8mm"></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm;border-top:.25mm solid #D5E2EE;padding-top:3mm">
+          <div><div class="lx" style="font-size:15pt;font-weight:600;color:var(--ink)">8 mm</div><div class="small">min. print height</div></div>
+          <div><div class="lx" style="font-size:15pt;font-weight:600;color:var(--ink)">32 px</div><div class="small">min. screen height</div></div>
+        </div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12mm;margin-top:6mm">
+      <ul class="list small">
+        <li>The tagline is the smallest element of the logo. At 50 mm / 300 px wide and above it reads comfortably; below 40 mm / 240 px it becomes illegible — switch to the symbol instead.</li>
+        <li>Where the logo must appear smaller than its minimum (favicons, app icons, social avatars), use the Symbol alone.</li>
+      </ul>
+      <ul class="list small">
+        <li>Use the full-colour logo on white or very light backgrounds for best visibility.</li>
+        <li>On dark backgrounds use the Reverse logo; on brand blue or green use Mono white.</li>
+        <li>Always reproduce from the master files — never from screenshots or photocopies.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">08</span></div>
+</section>
+
+<!-- ============ 09 PRIMARY COLOURS ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>03</b>Colour</div></div>
+  <div class="body">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end">
+      <div><div class="eyebrow">Brand Colours</div><div class="title">Primary palette</div></div>
+      <p class="small" style="width:110mm;text-align:right">Values taken from the colours coded on mediline.ca and cross-checked against the supplied logo artwork. CMYK values are calculated conversions — confirm with a press proof.</p>
+    </div>
+    <div class="rule"></div>
+    <style>.sw{border-radius:3mm;overflow:hidden;display:flex;flex-direction:column}.sw .c{flex:1;padding:6mm;display:flex;flex-direction:column;justify-content:space-between}.sw .nm{font:600 15pt 'Lexend';line-height:1.1}.sw .role{font-size:8.2pt;opacity:.9;margin-top:1.5mm;max-width:62mm}.sw .spec{background:#fff;border:.25mm solid var(--line);border-top:0;border-radius:0 0 3mm 3mm;padding:3.5mm 6mm;display:grid;grid-template-columns:auto 1fr;column-gap:5mm;row-gap:.8mm;font-size:8pt}.sw .spec b{font:600 6.5pt 'Lexend';letter-spacing:.14em;color:var(--muted);padding-top:.5mm}.sw .spec span{color:var(--ink);font-weight:600}</style>
+    <div class="grid" style="grid-template-columns:1.25fr 1fr 1fr;gap:5mm;height:120mm">
+      <div class="sw"><div class="c" style="background:var(--blue);color:#fff"><div class="cap" style="color:rgba(255,255,255,.75)">Primary · 01</div><div><div class="nm">Mediline Blue</div><div class="role">The lead colour: wordmark, headlines, primary buttons and key brand surfaces.</div></div></div>
+        <div class="spec"><b>HEX</b><span>#0068B5</span><b>RGB</b><span>0 · 104 · 181</span><b>CMYK</b><span>100 · 43 · 0 · 29</span></div></div>
+      <div class="sw"><div class="c" style="background:var(--deep);color:#fff"><div class="cap" style="color:rgba(255,255,255,.75)">Primary · 02</div><div><div class="nm">Deep Blue</div><div class="role">Depth and authority: gradients, hover states and dark panels.</div></div></div>
+        <div class="spec"><b>HEX</b><span>#004B8D</span><b>RGB</b><span>0 · 75 · 141</span><b>CMYK</b><span>100 · 47 · 0 · 45</span></div></div>
+      <div class="sw"><div class="c" style="background:var(--green);color:var(--ink)"><div class="cap" style="color:rgba(31,45,61,.7)">Primary · 03</div><div><div class="nm">Leaf Green</div><div class="role">Growth and wellbeing: highlights, accents and calls to action on dark.</div></div></div>
+        <div class="spec"><b>HEX</b><span>#6BCB2D</span><b>RGB</b><span>107 · 203 · 45</span><b>CMYK</b><span>47 · 0 · 78 · 20</span></div></div>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">09</span></div>
+</section>
+
+<!-- ============ 10 SECONDARY & NEUTRALS ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>03</b>Colour</div></div>
+  <div class="body">
+    <div class="eyebrow">Brand Colours</div>
+    <div class="title">Secondary, neutrals &amp; signature gradient</div>
+    <div class="rule"></div>
+    <style>.ms{border-radius:2.5mm;overflow:hidden;border:.25mm solid var(--line)}.ms .c{height:34mm;padding:3mm;display:flex;align-items:flex-end;font:600 8.5pt 'Lexend'}.ms .s{padding:2.4mm 3mm;font-size:7pt;line-height:1.55;color:var(--slate)}.ms .s b{color:var(--ink);font-weight:600}</style>
+    <div style="display:grid;grid-template-columns:4fr 5fr;gap:8mm">
+      <div>
+        <div class="cap" style="margin-bottom:2.5mm">Secondary</div>
+        <div class="grid" style="grid-template-columns:repeat(4,1fr);gap:3mm">
+          <div class="ms"><div class="c" style="background:var(--sky);color:var(--ink)">Sky Blue</div><div class="s"><b>#29A8E0</b><br>41 · 168 · 224<br>82 · 25 · 0 · 12</div></div>
+          <div class="ms"><div class="c" style="background:var(--fresh);color:var(--ink)">Fresh Green</div><div class="s"><b>#8EDB4F</b><br>142 · 219 · 79<br>35 · 0 · 64 · 14</div></div>
+          <div class="ms"><div class="c" style="background:var(--forest);color:#fff">Forest</div><div class="s"><b>#4DAA1A</b><br>77 · 170 · 26<br>55 · 0 · 85 · 33</div></div>
+          <div class="ms"><div class="c" style="background:var(--teal);color:#fff">Care Teal</div><div class="s"><b>#00886A</b><br>0 · 136 · 106<br>100 · 0 · 22 · 47</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="cap" style="margin-bottom:2.5mm">Neutrals</div>
+        <div class="grid" style="grid-template-columns:repeat(5,1fr);gap:3mm">
+          <div class="ms"><div class="c" style="background:var(--ink);color:#fff">Ink</div><div class="s"><b>#1F2D3D</b><br>31 · 45 · 61<br>49 · 26 · 0 · 76</div></div>
+          <div class="ms"><div class="c" style="background:var(--slate);color:#fff">Slate</div><div class="s"><b>#435060</b><br>67 · 80 · 96<br>30 · 17 · 0 · 62</div></div>
+          <div class="ms"><div class="c" style="background:var(--muted);color:#fff">Muted</div><div class="s"><b>#8A97A8</b><br>138 · 151 · 168<br>18 · 10 · 0 · 34</div></div>
+          <div class="ms"><div class="c" style="background:var(--mist);color:var(--ink)">Mist</div><div class="s"><b>#EEF5FB</b><br>238 · 245 · 251<br>5 · 2 · 0 · 2</div></div>
+          <div class="ms"><div class="c" style="background:#fff;color:var(--ink)">White</div><div class="s"><b>#FFFFFF</b><br>255 · 255 · 255<br>0 · 0 · 0 · 0</div></div>
+        </div>
+      </div>
+    </div>
+    <p class="small" style="margin-top:2.5mm;font-size:7pt;color:var(--muted)">Values read HEX / RGB / CMYK. Care Teal and Slate are sampled from the logo’s tagline and descriptor; all other values are from the colour tokens on mediline.ca.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8mm;margin-top:5mm">
+      <div>
+        <div class="cap" style="margin-bottom:2.5mm">Signature gradient</div>
+        <div style="height:26mm;border-radius:2.5mm;background:var(--grad);position:relative">
+          <span style="position:absolute;left:3mm;bottom:2.5mm;font:600 7pt 'Lexend';color:#fff">#0068B5</span>
+          <span style="position:absolute;right:3mm;bottom:2.5mm;font:600 7pt 'Lexend';color:var(--ink)">#6BCB2D</span>
+        </div>
+        <p class="small" style="margin-top:2mm">Mirrors the logo’s blue-to-green flow. Use only as a thin accent — rules, progress bars, edge strips — never as a large background behind text.</p>
+      </div>
+      <div>
+        <div class="cap" style="margin-bottom:2.5mm">Colour proportion</div>
+        <div style="height:26mm;border-radius:2.5mm;overflow:hidden;display:flex;border:.25mm solid var(--line)">
+          <div style="flex:55;background:#fff;display:flex;align-items:flex-end;padding:2.5mm;font:600 7pt 'Lexend'">White &amp; Mist 55%</div>
+          <div style="flex:20;background:var(--blue);color:#fff;display:flex;align-items:flex-end;padding:2.5mm;font:600 7pt 'Lexend'">Blue 20%</div>
+          <div style="flex:13;background:var(--ink);color:#fff;display:flex;align-items:flex-end;padding:2.5mm;font:600 7pt 'Lexend'">Ink 13%</div>
+          <div style="flex:8;background:var(--green)"></div><div style="flex:4;background:var(--sky)"></div>
+        </div>
+        <p class="small" style="margin-top:2mm">Green 8% · Secondary accents 4%. A calm, light canvas with blue leading and green used sparingly to signal action and growth.</p>
+      </div>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">10</span></div>
+</section>
+
+<!-- ============ 11 COLOUR USAGE ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>03</b>Colour</div></div>
+  <div class="body">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end">
+      <div><div class="eyebrow">Colour Usage</div><div class="title">Approved combinations &amp; contrast</div></div>
+      <p class="small" style="width:100mm;text-align:right">Ratios per WCAG 2.1. Body text requires 4.5 : 1 (AA); large text (≥ 18pt, or 14pt bold) requires 3 : 1.</p>
+    </div>
+    <div class="rule"></div>
+    <style>.cb{border-radius:3mm;height:52mm;padding:4mm;display:flex;flex-direction:column;justify-content:space-between;position:relative}.cb .aa{font:600 20pt 'Lexend';line-height:1}.cb .r{font:600 7pt 'Lexend';letter-spacing:.06em}.cb .bdg{position:absolute;right:3.5mm;top:3.5mm;font:700 5.8pt 'Lexend';letter-spacing:.1em;padding:.8mm 1.8mm;border-radius:3mm}</style>
+    <div class="cap" style="margin-bottom:2.5mm;color:var(--forest)">✓ Approved</div>
+    <div class="grid" style="grid-template-columns:repeat(6,1fr);gap:3.5mm">
+      <div class="cb" style="background:#fff;border:.25mm solid var(--line);color:var(--ink)"><span class="bdg" style="background:#E8F7DC;color:#2F7A0E">AAA</span><div class="aa">Aa</div><div class="r">Ink on White<br>13.99 : 1</div></div>
+      <div class="cb" style="background:#fff;border:.25mm solid var(--line);color:var(--blue)"><span class="bdg" style="background:#E8F7DC;color:#2F7A0E">AA</span><div class="aa">Aa</div><div class="r">Blue on White<br>5.76 : 1</div></div>
+      <div class="cb" style="background:var(--blue);color:#fff"><span class="bdg" style="background:rgba(255,255,255,.2);color:#fff">AA</span><div class="aa">Aa</div><div class="r">White on Blue<br>5.76 : 1</div></div>
+      <div class="cb" style="background:var(--deep);color:#fff"><span class="bdg" style="background:rgba(255,255,255,.2);color:#fff">AAA</span><div class="aa">Aa</div><div class="r">White on Deep Blue<br>8.78 : 1</div></div>
+      <div class="cb" style="background:var(--ink);color:var(--green)"><span class="bdg" style="background:rgba(255,255,255,.12);color:#fff">AA</span><div class="aa">Aa</div><div class="r">Green on Ink<br>6.80 : 1</div></div>
+      <div class="cb" style="background:var(--green);color:var(--ink)"><span class="bdg" style="background:rgba(31,45,61,.12);color:var(--ink)">AA</span><div class="aa">Aa</div><div class="r">Ink on Green<br>6.80 : 1</div></div>
+    </div>
+    <div class="cap" style="margin:5mm 0 2.5mm;color:#D64545">✕ Avoid for text</div>
+    <div class="grid" style="grid-template-columns:repeat(6,1fr);gap:3.5mm">
+      <div class="cb" style="background:var(--green);color:#fff;height:40mm"><span class="bdg" style="background:#fff;color:#D64545">FAIL</span><div class="aa" style="font-size:16pt">Aa</div><div class="r">White on Green<br>2.06 : 1</div></div>
+      <div class="cb" style="background:var(--sky);color:#fff;height:40mm"><span class="bdg" style="background:#fff;color:#D64545">FAIL</span><div class="aa" style="font-size:16pt">Aa</div><div class="r">White on Sky<br>2.70 : 1</div></div>
+      <div class="cb" style="background:#fff;border:.25mm solid var(--line);color:var(--muted);height:40mm"><span class="bdg" style="background:#FDECEC;color:#D64545">LARGE ONLY</span><div class="aa" style="font-size:16pt">Aa</div><div class="r">Muted on White<br>2.97 : 1</div></div>
+      <div class="cb" style="background:var(--blue);color:var(--green);height:40mm"><span class="bdg" style="background:#fff;color:#D64545">FAIL</span><div class="aa" style="font-size:16pt">Aa</div><div class="r">Green on Blue<br>2.80 : 1</div></div>
+      <div style="grid-column:span 2;padding:1mm 0 0 2mm">
+        <ul class="list small" style="font-size:7.8pt">
+          <li>Leaf Green is a highlight, not a text colour on white — pair it with Ink.</li>
+          <li>Use Muted only for captions or labels at 12pt+, never for body text.</li>
+          <li>Do not place green type on blue or blue type on green.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">11</span></div>
+</section>
+
+<!-- ============ 12 TYPOGRAPHY ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>04</b>Typography</div></div>
+  <div class="body">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end">
+      <div><div class="eyebrow">Typography System</div><div class="title">Two typefaces, one clear voice</div></div>
+      <p class="small" style="width:112mm;text-align:right">Both families are free Google Fonts already used on mediline.ca. The logo wordmark is supplied artwork — never re-set it in any font.</p>
+    </div>
+    <div class="rule"></div>
+    <div class="grid" style="grid-template-columns:1fr 1fr;gap:6mm">
+      <div class="card" style="padding:6mm;height:118mm;display:flex;flex-direction:column;background:var(--ink);color:#fff;position:relative;overflow:hidden">
+        <div style="display:flex;justify-content:space-between"><span class="cap" style="color:var(--fresh)">Primary · Headings &amp; display</span><span class="cap" style="color:rgba(255,255,255,.5)">Google Fonts</span></div>
+        <div style="display:flex;align-items:flex-end;gap:6mm;margin-top:3mm"><div class="lx" style="font-size:70pt;font-weight:600;line-height:.95;letter-spacing:-.03em">Aa</div><div style="padding-bottom:2.5mm"><div class="lx" style="font-size:20pt;font-weight:600">Lexend</div><div style="font-size:8pt;color:rgba(255,255,255,.6)">Light 300 · Regular 400 · Medium 500 · SemiBold 600 · Bold 700</div></div></div>
+        <div class="lx" style="font-size:12pt;line-height:1.45;margin-top:5mm;letter-spacing:.02em;color:rgba(255,255,255,.92)">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 &amp; @ # % ( ) . , : ; ! ?</div>
+        <div style="display:flex;gap:5mm;margin-top:auto" class="lx"><span style="font-weight:300;font-size:11pt">Light</span><span style="font-weight:400;font-size:11pt">Regular</span><span style="font-weight:500;font-size:11pt">Medium</span><span style="font-weight:600;font-size:11pt;color:var(--fresh)">SemiBold</span><span style="font-weight:700;font-size:11pt">Bold</span></div>
+        <p style="color:rgba(255,255,255,.7);font-size:8pt;margin-top:3mm">A geometric sans designed for readability. Its open, rounded forms echo the soft geometry of the symbol and the bold wordmark.</p>
+      </div>
+      <div class="card" style="padding:6mm;height:118mm;display:flex;flex-direction:column">
+        <div style="display:flex;justify-content:space-between"><span class="cap" style="color:var(--blue)">Secondary · Body &amp; interface</span><span class="cap">Google Fonts</span></div>
+        <div style="display:flex;align-items:flex-end;gap:6mm;margin-top:3mm"><div style="font-size:70pt;font-weight:600;line-height:.95;letter-spacing:-.02em;color:var(--blue)">Aa</div><div style="padding-bottom:2.5mm"><div style="font-size:20pt;font-weight:600">Source Sans 3</div><div style="font-size:8pt;color:var(--muted)">Regular 400 · Italic · SemiBold 600 · Bold 700</div></div></div>
+        <div style="font-size:12.5pt;line-height:1.45;margin-top:5mm;letter-spacing:.02em;color:var(--ink)">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 &amp; @ # % ( ) . , : ; ! ?</div>
+        <div style="display:flex;gap:5mm;margin-top:auto"><span style="font-size:11.5pt">Regular</span><span style="font-size:11.5pt;font-style:italic">Italic</span><span style="font-size:11.5pt;font-weight:600;color:var(--blue)">SemiBold</span><span style="font-size:11.5pt;font-weight:700">Bold</span></div>
+        <p style="font-size:8pt;margin-top:3mm">A humanist sans built for long-form reading and dense interfaces — forms, schedules, credentials and reports. Fallback: Arial / Helvetica.</p>
+      </div>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">12</span></div>
+</section>
+
+<!-- ============ 13 TYPE HIERARCHY ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>04</b>Typography</div></div>
+  <div class="body" style="display:grid;grid-template-columns:1fr 92mm;gap:12mm">
+    <div>
+      <div class="eyebrow">Typography Examples</div>
+      <div class="title">Hierarchy in practice</div>
+      <div class="rule"></div>
+      <style>.th{display:grid;grid-template-columns:30mm 1fr 34mm;align-items:baseline;border-bottom:.25mm solid var(--line);padding:3.8mm 0}.th .k{font:500 6.3pt 'Lexend';letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}.th .sp{font-size:7pt;color:var(--muted);text-align:right}</style>
+      <div class="th"><span class="k">Display</span><span class="lx" style="font-size:26pt;font-weight:600;letter-spacing:-.02em;line-height:1.1">Every shift covered.</span><span class="sp">Lexend SemiBold · 40/44</span></div>
+      <div class="th"><span class="k">Heading 1</span><span class="lx" style="font-size:18pt;font-weight:600;line-height:1.15">Care services you can trust</span><span class="sp">Lexend SemiBold · 32/38</span></div>
+      <div class="th"><span class="k">Heading 2</span><span class="lx" style="font-size:13pt;font-weight:500;line-height:1.2">From request to reliable coverage</span><span class="sp">Lexend Medium · 22/28</span></div>
+      <div class="th"><span class="k">Overline</span><span class="lx" style="font-size:7.5pt;font-weight:600;letter-spacing:.22em;color:var(--teal)">WHY FACILITIES CHOOSE MEDILINE</span><span class="sp">Lexend SemiBold · 12 · +220</span></div>
+      <div class="th"><span class="k">Body</span><span style="font-size:10pt;color:var(--slate)">Every nurse, PSW and support worker is credential-checked, interviewed and reference-verified.</span><span class="sp">Source Sans 3 · 16/26</span></div>
+      <div class="th"><span class="k">Caption</span><span style="font-size:8pt;color:var(--muted)">A staffing coordinator responds within one business hour.</span><span class="sp">Source Sans 3 · 13/18</span></div>
+      <div class="th" style="border:0"><span class="k">Button</span><span style="display:flex;gap:3mm"><span class="lx" style="background:var(--blue);color:#fff;font-size:8pt;font-weight:600;padding:2mm 5mm;border-radius:6mm">Request Staff</span><span class="lx" style="border:.3mm solid var(--blue);color:var(--blue);font-size:8pt;font-weight:600;padding:2mm 5mm;border-radius:6mm">Book Consultation</span></span><span class="sp">Lexend SemiBold · 15</span></div>
+    </div>
+    <div class="card sh" style="background:#fff;padding:0;overflow:hidden;align-self:start;margin-top:4mm">
+      <div style="height:50mm;background:url(img/post.jpg) center/cover"></div>
+      <div style="padding:6mm">
+        <div class="lx" style="font-size:6.5pt;font-weight:600;letter-spacing:.22em;color:var(--teal)">OUR SERVICES</div>
+        <div class="lx" style="font-size:15pt;font-weight:600;line-height:1.15;margin:2mm 0 2.5mm">Post Hospital Care</div>
+        <p style="font-size:8.6pt;line-height:1.5">Seamless recovery support after discharge, with skilled professionals guiding residents through every stage of rehabilitation.</p>
+        <div class="lx" style="display:flex;align-items:center;gap:1.5mm;margin-top:4mm;font-size:8pt;font-weight:600;color:var(--blue)">View Details <svg style="width:3.5mm;height:3.5mm;color:var(--blue)"><use href="#i-arrow"/></svg></div>
+      </div>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">13</span></div>
+</section>
+
+<!-- ============ 14 CORRECT USAGE ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>05</b>Logo Usage</div></div>
+  <div class="body" style="display:grid;grid-template-columns:86mm 1fr;gap:10mm">
+    <div>
+      <div class="eyebrow">Identity Usage</div>
+      <div class="title">Correct usage</div>
+      <div class="rule"></div>
+      <ul class="list chk" style="margin-bottom:5mm">
+        <li>Use only the original Mediline artwork and colours.</li>
+        <li>Maintain at least 1X clear space around the logo.</li>
+        <li>Place the logo on clean, high-contrast backgrounds.</li>
+        <li>Scale proportionally and respect the minimum sizes.</li>
+        <li>Choose the variant that matches the background: Primary on light, Reverse on Ink, Mono white on brand colour.</li>
+        <li>On photography, place the logo over a calm area or a dark overlay of at least 60%.</li>
+      </ul>
+      <div class="card" style="padding:4mm 5mm"><div class="cap" style="color:var(--blue);margin-bottom:1mm">Next page</div><p class="small">Incorrect usage — the eight most common mistakes to avoid.</p></div>
+    </div>
+    <div class="grid" style="grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:4mm">
+      <div style="border-radius:3mm;border:.25mm solid var(--line);display:flex;align-items:center;justify-content:center;position:relative"><img src="img/logo-primary.png" style="width:66mm"><span class="cap" style="position:absolute;left:4mm;bottom:3mm">Primary on White</span></div>
+      <div style="border-radius:3mm;background:var(--ink);display:flex;align-items:center;justify-content:center;position:relative"><img src="img/logo-reverse.png" style="width:66mm"><span class="cap" style="position:absolute;left:4mm;bottom:3mm;color:rgba(255,255,255,.6)">Reverse on Ink</span></div>
+      <div style="border-radius:3mm;background:var(--blue);display:flex;align-items:center;justify-content:center;position:relative"><img src="img/logo-mono-white.png" style="width:66mm"><span class="cap" style="position:absolute;left:4mm;bottom:3mm;color:rgba(255,255,255,.7)">Mono white on Blue</span></div>
+      <div style="border-radius:3mm;background:url(img/hero.jpg) center 30%/cover;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden"><div style="position:absolute;inset:0;background:rgba(0,46,90,.72)"></div><img src="img/logo-mono-white.png" style="width:66mm;position:relative"><span class="cap" style="position:absolute;left:4mm;bottom:3mm;color:rgba(255,255,255,.7)">Mono white on photo + overlay</span></div>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">14</span></div>
+</section>
+
+<!-- ============ 15 INCORRECT USAGE ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>05</b>Logo Usage</div></div>
+  <div class="body">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end">
+      <div><div class="eyebrow" style="color:#D64545">Identity Usage · Don’ts</div><div class="title">Incorrect usage</div></div>
+      <p class="small" style="width:100mm;text-align:right">These examples protect the integrity of the identity. If an application calls for one of these, choose a different variant or layout instead.</p>
+    </div>
+    <div class="rule" style="background:#D64545"></div>
+    <style>.dn{border-radius:3mm;border:.25mm solid var(--line);height:60mm;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}.dn .x{position:absolute;left:3.5mm;top:3.5mm;width:5mm;height:5mm;border-radius:50%;background:#D64545;color:#fff;font:700 7pt 'Lexend';display:flex;align-items:center;justify-content:center;z-index:2}.dn .l{position:absolute;left:3.5mm;right:3.5mm;bottom:3mm;font-size:7.6pt;color:var(--ink);font-weight:600;z-index:2}</style>
+    <div class="grid" style="grid-template-columns:repeat(4,1fr);gap:4mm">
+      <div class="dn"><span class="x">✕</span><img src="img/logo-primary.png" style="width:50mm;height:9mm;margin-top:-5mm"><span class="l">Don’t stretch or squash</span></div>
+      <div class="dn"><span class="x">✕</span><img src="img/logo-primary.png" style="width:44mm;transform:rotate(-14deg);margin-top:-5mm"><span class="l">Don’t rotate or tilt</span></div>
+      <div class="dn"><span class="x">✕</span><img src="img/logo-primary.png" style="width:52mm;filter:hue-rotate(150deg) saturate(1.3);margin-top:-5mm"><span class="l">Don’t change the colours</span></div>
+      <div class="dn"><span class="x">✕</span><img src="img/logo-primary.png" style="width:52mm;filter:drop-shadow(1.2mm 1.5mm 1mm rgba(0,0,0,.55));margin-top:-5mm"><span class="l">Don’t add shadows or effects</span></div>
+      <div class="dn" style="background:var(--blue);border:0"><span class="x">✕</span><img src="img/logo-primary.png" style="width:52mm;margin-top:-5mm"><span class="l" style="color:#fff">Don’t use full colour on brand blue</span></div>
+      <div class="dn" style="background:url(img/nursing.jpg) center/cover;border:0"><span class="x">✕</span><img src="img/logo-primary.png" style="width:52mm;margin-top:-5mm"><div style="position:absolute;left:0;right:0;bottom:0;height:11mm;background:linear-gradient(0deg,rgba(0,0,0,.65),rgba(0,0,0,0))"></div><span class="l" style="color:#fff">Don’t place on busy imagery</span></div>
+      <div class="dn"><span class="x">✕</span><div style="display:flex;align-items:center;gap:2mm;margin-top:-5mm"><img src="img/wordmark.png" style="width:36mm"><img src="img/symbol.png" style="height:13mm"></div><span class="l">Don’t rearrange the elements</span></div>
+      <div class="dn"><span class="x">✕</span><div style="display:flex;align-items:center;gap:1.2mm;margin-top:-5mm"><img src="img/logo-primary.png" style="width:40mm"><span class="lx" style="font-size:8pt;font-weight:600;color:var(--ink);line-height:1.1">Staffing<br>Experts</span></div><span class="l">Don’t crowd the clear space</span></div>
+    </div>
+    <div style="display:flex;gap:10mm;margin-top:5mm" class="small">
+      <span>✕ Don’t outline, emboss or animate parts of the logo</span><span>✕ Don’t re-type the wordmark</span><span>✕ Don’t remove the tagline or ™ from the primary logo</span>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">15</span></div>
+</section>
+
+<!-- ============ 16 GRAPHIC ELEMENTS ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>06</b>Visual Language</div></div>
+  <div class="body">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end">
+      <div><div class="eyebrow">Graphic Elements</div><div class="title">Supporting shapes &amp; devices</div></div>
+      <p class="small" style="width:110mm;text-align:right">Supporting elements are drawn from the logo’s geometry. They frame content and add recognisability — they never replace or compete with the logo.</p>
+    </div>
+    <div class="rule"></div>
+    <div class="grid" style="grid-template-columns:1.1fr 1fr 1fr;gap:5mm">
+      <div class="card" style="height:72mm;position:relative;overflow:hidden;background:var(--mist)">
+        <svg style="position:absolute;left:8mm;top:6mm;width:44mm;height:44mm" viewBox="0 0 100 100"><defs><clipPath id="cp"><path d="M38 2H62A8 8 0 0 1 70 10V30H90A8 8 0 0 1 98 38V62A8 8 0 0 1 90 70H70V90A8 8 0 0 1 62 98H38A8 8 0 0 1 30 90V70H10A8 8 0 0 1 2 62V38A8 8 0 0 1 10 30H30V10A8 8 0 0 1 38 2Z"/></clipPath></defs><image href="img/nursing.jpg" x="-30" y="0" width="160" height="100" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp)"/></svg>
+        <svg style="position:absolute;left:58mm;top:7mm;width:24mm;height:24mm;fill:var(--blue)"><use href="#plus"/></svg>
+        <svg style="position:absolute;left:63mm;top:35mm;width:14mm;height:14mm;fill:none;stroke:var(--green);stroke-width:6" viewBox="0 0 100 100"><use href="#plus"/></svg>
+        <div style="position:absolute;left:5mm;bottom:4mm;right:5mm"><div class="lx" style="font-weight:600;font-size:9pt">01 · The Care Cross</div><div class="small" style="font-size:7.3pt">Soft-cornered cross from the symbol — use as an image frame, solid accent or outline.</div></div>
+      </div>
+      <div class="card" style="height:72mm;position:relative;overflow:hidden;background:#fff;border:.25mm solid var(--line)">
+        <div style="position:absolute;left:8mm;right:8mm;top:12mm;display:flex;align-items:center;gap:3mm"><div style="flex:1;height:.5mm;background:var(--teal)"></div><span class="lx" style="font-size:7.5pt;font-weight:600;letter-spacing:.3em;color:var(--teal)">CARE BEYOND TOMORROW</span><div style="flex:1;height:.5mm;background:var(--teal)"></div></div>
+        <div style="position:absolute;left:8mm;right:8mm;top:24mm;display:flex;align-items:center;gap:3mm"><div style="width:10mm;height:.5mm;background:var(--teal)"></div><span class="lx" style="font-size:7.5pt;font-weight:600;letter-spacing:.3em;color:var(--teal)">OUR SERVICES</span></div>
+        <div style="position:absolute;left:8mm;right:8mm;top:35mm;height:1mm;border-radius:1mm;background:var(--grad)"></div>
+        <div style="position:absolute;left:5mm;bottom:4mm;right:5mm"><div class="lx" style="font-weight:600;font-size:9pt">02 · Tagline rule &amp; gradient line</div><div class="small" style="font-size:7.3pt">The framed-text device from the logo, used for overlines and section labels; the gradient line as a divider.</div></div>
+      </div>
+      <div class="card" style="height:72mm;position:relative;overflow:hidden;background:var(--deep)">
+        <svg style="position:absolute;inset:0;width:100%;height:100%"><defs><pattern id="pt" width="13mm" height="13mm" patternUnits="userSpaceOnUse"><svg x="3.5mm" y="3.5mm" width="6mm" height="6mm" viewBox="0 0 100 100" style="fill:rgba(255,255,255,.10)"><use href="#plus"/></svg></pattern></defs><rect width="100%" height="100%" fill="url(#pt)"/></svg>
+        <svg style="position:absolute;left:29.5mm;top:16.5mm;width:6mm;height:6mm;fill:var(--green)"><use href="#plus"/></svg>
+        <div style="position:absolute;left:0;right:0;bottom:0;padding:4mm 5mm;background:linear-gradient(0deg,rgba(0,40,80,.95),rgba(0,40,80,0))"><div class="lx" style="font-weight:600;font-size:9pt;color:#fff">03 · Cross pattern</div><div class="small" style="font-size:7.3pt;color:rgba(255,255,255,.75)">A quiet repeat at 8–12% opacity for backgrounds; one cross may be highlighted in green.</div></div>
+      </div>
+    </div>
+    <div class="grid" style="grid-template-columns:1fr 1fr;gap:5mm;margin-top:5mm">
+      <div class="card" style="height:50mm;position:relative;overflow:hidden;background:#fff;border:.25mm solid var(--line)">
+        <svg viewBox="0 0 400 120" style="position:absolute;left:0;top:0;width:100%;height:100%" preserveAspectRatio="none"><path d="M0 120 C120 120 160 40 400 30 L400 120Z" fill="url(#g1)" opacity=".14"/><path d="M0 120 C140 118 190 64 400 60" fill="none" stroke="url(#g1)" stroke-width="2"/></svg>
+        <div style="position:absolute;left:5mm;top:4mm;width:62mm"><div class="lx" style="font-weight:600;font-size:9pt">04 · Leaf curve</div><div class="small" style="font-size:7.3pt">A single sweeping curve derived from the leaf, used to soften the base of covers, banners and slides.</div></div>
+      </div>
+      <div class="card" style="height:50mm;position:relative;overflow:hidden;padding:5mm;display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm">
+        <div style="background:#fff;border-radius:6mm 6mm 6mm 1.5mm;display:flex;align-items:center;justify-content:center;font:600 7pt 'Lexend';color:var(--slate)">Cards · 3 mm radius</div>
+        <div style="background:var(--blue);border-radius:10mm;display:flex;align-items:center;justify-content:center;font:600 7pt 'Lexend';color:#fff;height:10mm;align-self:center">Pill buttons</div>
+        <div><div class="lx" style="font-weight:600;font-size:9pt">05 · Soft corners</div><div class="small" style="font-size:7.3pt">Rounded radii mirror the symbol. Avoid sharp-cornered boxes.</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">16</span></div>
+</section>
+
+<!-- ============ 17 ICONOGRAPHY ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>06</b>Visual Language</div></div>
+  <div class="body" style="display:grid;grid-template-columns:1fr 84mm;gap:12mm">
+    <div>
+      <div class="eyebrow">Iconography</div>
+      <div class="title">Clear, friendly line icons</div>
+      <div class="rule"></div>
+      <style>.ic{background:var(--mist);border-radius:3mm;height:36mm;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.5mm}.ic svg{width:11mm;height:11mm;color:var(--blue)}.ic span{font:500 6.3pt 'Lexend';color:var(--slate);letter-spacing:.04em}</style>
+      <div class="grid" style="grid-template-columns:repeat(6,1fr);gap:3mm">
+        <div class="ic"><svg><use href="#i-users"/></svg><span>Staffing</span></div>
+        <div class="ic"><svg><use href="#i-cal"/></svg><span>Shift filled</span></div>
+        <div class="ic"><svg><use href="#i-shield"/></svg><span>Vetted</span></div>
+        <div class="ic"><svg><use href="#i-clock"/></svg><span>24/7</span></div>
+        <div class="ic"><svg><use href="#i-pin"/></svg><span>Nationwide</span></div>
+        <div class="ic"><svg><use href="#i-pill"/></svg><span>Medication</span></div>
+        <div class="ic"><svg><use href="#i-heart"/></svg><span>Care</span></div>
+        <div class="ic"><svg><use href="#i-clip"/></svg><span>Compliance</span></div>
+        <div class="ic"><svg><use href="#i-steth"/></svg><span>Nursing</span></div>
+        <div class="ic"><svg><use href="#i-home"/></svg><span>Care home</span></div>
+        <div class="ic"><svg><use href="#i-chat"/></svg><span>Contact</span></div>
+        <div class="ic"><svg><use href="#i-badge"/></svg><span>Credentials</span></div>
+      </div>
+      <div class="grid" style="grid-template-columns:repeat(4,1fr);gap:3mm;margin-top:4mm">
+        <div style="background:var(--blue);border-radius:3mm;height:30mm;display:flex;align-items:center;justify-content:center"><svg style="width:10mm;height:10mm;color:#fff;--ac:#8EDB4F"><use href="#i-shield"/></svg></div>
+        <div style="background:var(--ink);border-radius:3mm;height:30mm;display:flex;align-items:center;justify-content:center"><svg style="width:10mm;height:10mm;color:#fff;--ac:#6BCB2D"><use href="#i-clock"/></svg></div>
+        <div style="background:#fff;border:.25mm solid var(--line);border-radius:3mm;height:30mm;display:flex;align-items:center;justify-content:center"><div style="width:14mm;height:14mm;border-radius:50%;background:#E3F1FB;display:flex;align-items:center;justify-content:center"><svg style="width:8mm;height:8mm;color:var(--blue)"><use href="#i-heart"/></svg></div></div>
+        <div style="background:#fff;border:.25mm solid var(--line);border-radius:3mm;height:30mm;display:flex;align-items:center;justify-content:center"><svg style="width:10mm;height:10mm;color:var(--ink);--ac:var(--ink)"><use href="#i-users"/></svg></div>
+      </div>
+      <div class="cap" style="margin-top:2mm">On Blue · On Ink · In a tinted container · Single-colour</div>
+    </div>
+    <div style="padding-top:20mm">
+      <div class="card" style="background:#fff;border:.25mm solid var(--line);height:44mm;position:relative;margin-bottom:5mm;display:flex;align-items:center;justify-content:center">
+        <div style="width:36mm;height:36mm;position:relative;background-image:linear-gradient(rgba(0,104,181,.12) .2mm,transparent .2mm),linear-gradient(90deg,rgba(0,104,181,.12) .2mm,transparent .2mm);background-size:1.5mm 1.5mm;border:.25mm solid rgba(0,104,181,.3)">
+          <div style="position:absolute;inset:3mm;border:.25mm dashed rgba(107,203,45,.8)"></div>
+          <svg style="position:absolute;inset:0;width:100%;height:100%;color:var(--blue)"><use href="#i-shield"/></svg>
+        </div>
+      </div>
+      <div class="cap" style="color:var(--blue);margin-bottom:2mm">Icon specification</div>
+      <ul class="list small">
+        <li><b>Grid:</b> 24 × 24 px with a 2 px safe area.</li>
+        <li><b>Stroke:</b> 1.75 px, round caps and joins; no fills.</li>
+        <li><b>Colour:</b> Blue body with a Leaf Green accent stroke. Single-colour Ink or White where space or contrast requires.</li>
+        <li><b>Corners:</b> 2–2.5 px radii, echoing the soft cross.</li>
+        <li>Keep icons literal and calm. Avoid 3D, emoji-style or clip-art icons.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">17</span></div>
+</section>
+
+<!-- ============ 18 PHOTOGRAPHY ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>06</b>Visual Language</div></div>
+  <div class="body" style="display:grid;grid-template-columns:1fr 78mm;gap:10mm">
+    <div style="display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:3.5mm">
+      <div style="grid-row:span 2;border-radius:3mm;background:url(img/hero.jpg) 38% center/cover;position:relative"><span class="tag" style="position:absolute;left:3mm;bottom:3mm;background:rgba(255,255,255,.92);color:var(--ink)">Confident professionals</span></div>
+      <div style="border-radius:3mm;background:url(img/nursing.jpg) center/cover;position:relative"><span class="tag" style="position:absolute;left:3mm;bottom:3mm;background:rgba(255,255,255,.92);color:var(--ink)">Warm, real moments</span></div>
+      <div style="border-radius:3mm;background:url(img/medication.jpg) center/cover;position:relative"><span class="tag" style="position:absolute;left:3mm;bottom:3mm;background:rgba(255,255,255,.92);color:var(--ink)">Competence in action</span></div>
+    </div>
+    <div>
+      <div class="eyebrow">Photography &amp; Imagery</div>
+      <div class="title">Real people, real care</div>
+      <div class="rule"></div>
+      <p style="margin-bottom:4mm;font-size:9pt">Imagery shows the people behind every filled shift — capable professionals and residents treated with dignity.</p>
+      <div class="cap" style="color:var(--forest);margin-bottom:1.5mm">Do</div>
+      <ul class="list chk small" style="margin-bottom:3.5mm">
+        <li><b>Subject:</b> nurses, PSWs and support workers with residents in care-home, retirement and hospital settings.</li>
+        <li><b>Light:</b> natural, soft and bright; clean whites and gentle shadows.</li>
+        <li><b>Composition:</b> eye-level and close; leave calm space for copy.</li>
+        <li><b>Tone:</b> warm, respectful, quietly confident. Blues and greens in uniforms or settings are a bonus.</li>
+      </ul>
+      <div class="cap" style="color:#D64545;margin-bottom:1.5mm">Avoid</div>
+      <ul class="list crs small">
+        <li>Distress, emergencies or visible medical procedures.</li>
+        <li>Over-staged stock, heavy filters or harsh colour casts.</li>
+        <li>Identifiable residents without written consent.</li>
+      </ul>
+      <p style="font-size:6.8pt;color:var(--muted);margin-top:3mm">Images shown are from mediline.ca. Confirm licence terms before using them in print or paid media.</p>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">18</span></div>
+</section>
+
+<!-- ============ 19 STATIONERY ============ -->
+<section class="page" style="background:linear-gradient(160deg,#EAF2F9 0%,#F4F8FB 60%,#EDF6E6 100%)">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>07</b>Applications</div></div>
+  <div class="body">
+    <div class="eyebrow">Business Stationery</div>
+    <div class="title">Letterhead, cards &amp; envelope</div>
+    <div class="rule"></div>
+    <!-- letterhead A4 portrait: 210x297 -> scale 0.43 => 90.3 x 127.7mm -->
+    <div class="sh" style="position:absolute;left:0;top:30mm;width:90mm;height:127mm;background:#fff;border-radius:.6mm;overflow:hidden">
+      <div style="position:absolute;left:0;top:0;bottom:0;width:1.2mm;background:linear-gradient(180deg,#0068B5,#6BCB2D)"></div>
+      <img src="img/logo-primary.png" style="position:absolute;left:8mm;top:8mm;width:34mm">
+      <div style="position:absolute;right:7mm;top:9mm;text-align:right;font-size:4pt;line-height:1.55;color:var(--slate)">600 Matheson Blvd W, Unit 5<br>Mississauga, ON L5R 4B8<br>care@mediline.ca · mediline.ca</div>
+      <div style="position:absolute;left:8mm;right:8mm;top:28mm;font-size:4.2pt;line-height:1.7;color:var(--slate)">
+        <div style="margin-bottom:3mm">18 November 2026</div>
+        <div style="color:var(--ink);font-weight:600;margin-bottom:2.5mm">Re: Staffing partnership proposal</div>
+        <div style="margin-bottom:2mm">Thank you for the opportunity to support your facility. Mediline provides vetted, credential-checked healthcare professionals on a temporary, permanent or contract basis, anywhere in Canada.</div>
+        <div style="margin-bottom:2mm">Every nurse, PSW and support worker we place is credential-checked, interviewed and reference-verified before ever setting foot on your floor. Certifications, immunization records and clearances are submitted to you before your new staff member arrives.</div>
+        <div style="margin-bottom:2mm">You will have one named account contact, weekly check-ins, and fill confirmations before every shift starts.</div>
+        <div style="margin-top:4mm">Kind regards,</div>
+        <div style="color:var(--ink);font-weight:600;margin-top:4mm">Mediline Healthcare Solutions</div>
+      </div>
+      <div style="position:absolute;left:8mm;right:8mm;bottom:6mm;display:flex;align-items:center;gap:2mm"><div style="flex:1;height:.25mm;background:var(--teal)"></div><span class="lx" style="font-size:3.4pt;letter-spacing:.3em;color:var(--teal);font-weight:600">CARE BEYOND TOMORROW</span><div style="flex:1;height:.25mm;background:var(--teal)"></div></div>
+    </div>
+    <!-- business cards 85x55 -> 1:1 scale x0.95 -->
+    <div class="sh" style="position:absolute;left:104mm;top:30mm;width:81mm;height:52mm;background:#fff;border-radius:1.2mm;overflow:hidden">
+      <img src="img/logo-primary.png" style="position:absolute;left:6mm;top:6mm;width:34mm">
+      <div style="position:absolute;left:6mm;bottom:6mm">
+        <div class="lx" style="font-size:8pt;font-weight:600;color:var(--ink)">Jordan Ellis</div>
+        <div style="font-size:5.5pt;color:var(--teal);font-weight:600;letter-spacing:.12em;margin-bottom:2mm">STAFFING COORDINATOR</div>
+        <div style="font-size:5.2pt;line-height:1.6;color:var(--slate)">care@mediline.ca<br>mediline.ca<br>600 Matheson Blvd W, Unit 5, Mississauga, ON</div>
+      </div>
+      <div style="position:absolute;right:0;top:0;bottom:0;width:1.5mm;background:linear-gradient(180deg,#0068B5,#6BCB2D)"></div>
+    </div>
+    <div class="sh" style="position:absolute;left:181mm;top:54mm;width:81mm;height:52mm;background:var(--blue);border-radius:1.2mm;overflow:hidden;transform:rotate(-6deg)">
+      <svg style="position:absolute;right:-14mm;top:-12mm;width:56mm;height:56mm;fill:none;stroke:rgba(255,255,255,.12);stroke-width:1.2"><use href="#plus"/></svg>
+      <img src="img/symbol-mono-white.png" style="position:absolute;left:50%;top:44%;height:20mm;transform:translate(-50%,-50%)">
+      <div style="position:absolute;left:0;right:0;bottom:6mm;text-align:center" class="lx"><span style="font-size:5pt;letter-spacing:.32em;color:#fff;font-weight:500">CARE BEYOND TOMORROW</span></div>
+    </div>
+    <!-- envelope DL 220x110 -> 0.5 -->
+    <div class="sh" style="position:absolute;left:104mm;top:100mm;width:110mm;height:55mm;background:#fff;border-radius:.6mm;overflow:hidden">
+      <img src="img/logo-primary.png" style="position:absolute;left:6mm;top:6mm;width:30mm">
+      <div style="position:absolute;left:6mm;top:17mm;font-size:3.6pt;color:var(--slate);line-height:1.5">600 Matheson Blvd W, Unit 5 · Mississauga, ON L5R 4B8</div>
+      <div style="position:absolute;left:58mm;top:28mm;font-size:5pt;line-height:1.7;color:var(--ink)"><b>Director of Care</b><br>Long-Term Care Home<br>Ontario, Canada</div>
+      <div style="position:absolute;left:0;right:0;bottom:0;height:1.4mm;background:var(--grad)"></div>
+    </div>
+    <div class="cap" style="position:absolute;left:220mm;top:122mm;width:44mm;line-height:1.7">Letterhead A4<br>Business card 85 × 55 mm<br>Envelope DL 220 × 110 mm<br><span style="text-transform:none;letter-spacing:0;font-size:6.5pt">Names shown are illustrative.</span></div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">19</span></div>
+</section>
+
+<!-- ============ 20 EMAIL SIGNATURE & ID BADGE ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>07</b>Applications</div></div>
+  <div class="body" style="display:grid;grid-template-columns:1fr 110mm;gap:12mm">
+    <div>
+      <div class="eyebrow">Email Signature &amp; Staff ID</div>
+      <div class="title">Identity at every touchpoint</div>
+      <div class="rule"></div>
+      <div class="card sh" style="background:#fff;overflow:hidden">
+        <div style="background:#F3F6F9;padding:3mm 5mm;display:flex;gap:2mm;align-items:center;border-bottom:.25mm solid var(--line)"><span style="width:2.2mm;height:2.2mm;border-radius:50%;background:#E0E6EC"></span><span style="width:2.2mm;height:2.2mm;border-radius:50%;background:#E0E6EC"></span><span style="width:2.2mm;height:2.2mm;border-radius:50%;background:#E0E6EC"></span><span style="font-size:7pt;color:var(--muted);margin-left:3mm">Re: Weekend coverage confirmed</span></div>
+        <div style="padding:6mm 7mm">
+          <p style="font-size:8.5pt;margin-bottom:2mm">Hi there,</p>
+          <p style="font-size:8.5pt;margin-bottom:5mm">Your Saturday and Sunday shifts are confirmed. Credentials and clearances for both professionals are attached.</p>
+          <div style="display:flex;gap:5mm;align-items:center;border-top:.25mm solid var(--line);padding-top:5mm">
+            <img src="img/symbol.png" style="height:15mm">
+            <div style="width:.3mm;height:16mm;background:var(--line)"></div>
+            <div>
+              <div class="lx" style="font-size:9.5pt;font-weight:600">Jordan Ellis</div>
+              <div style="font-size:7pt;color:var(--teal);font-weight:600;letter-spacing:.1em">STAFFING COORDINATOR</div>
+              <div style="font-size:7.3pt;color:var(--slate);margin-top:1mm">care@mediline.ca &nbsp;·&nbsp; mediline.ca</div>
+              <div style="font-size:7.3pt;color:var(--slate)">Mediline Healthcare Solutions Inc.</div>
+            </div>
+          </div>
+          <div style="height:.8mm;border-radius:1mm;background:var(--grad);margin-top:4mm;width:60mm"></div>
+        </div>
+      </div>
+      <ul class="list small" style="margin-top:5mm">
+        <li>Signature: symbol at 60 px high, Lexend name, Source Sans 3 details; no slogans, quotes or extra images.</li>
+        <li>Staff ID: the professional’s name and role must be legible from 1.5 m — Lexend SemiBold, at least 14pt. Use a real, consented photo in the portrait circle.</li>
+      </ul>
+      <div class="cap" style="margin:5mm 0 2.5mm;color:var(--blue)">App icon &amp; favicon</div>
+      <div style="display:flex;gap:6mm;align-items:center">
+        <div class="sh" style="width:22mm;height:22mm;border-radius:5.5mm;background:var(--blue);display:flex;align-items:center;justify-content:center"><img src="img/symbol-mono-white.png" style="height:13mm"></div>
+        <div class="sh" style="width:22mm;height:22mm;border-radius:5.5mm;background:#fff;display:flex;align-items:center;justify-content:center"><img src="img/symbol.png" style="height:14mm"></div>
+        <div style="background:#EEF2F6;border-radius:2.5mm 2.5mm 0 0;padding:2.5mm 4mm;display:flex;align-items:center;gap:2mm;width:64mm;border:.25mm solid var(--line);border-bottom:0"><img src="img/symbol.png" style="height:4.5mm"><span style="font-size:7pt;color:var(--ink)">Mediline | Canada-Wide Healthcare Staffing</span></div>
+      </div>
+    </div>
+    <div style="position:relative;background:linear-gradient(160deg,#EAF2F9,#EDF6E6);border-radius:3mm;overflow:hidden">
+      <!-- lanyard -->
+      <div style="position:absolute;left:33mm;top:-4mm;width:7mm;height:40mm;background:var(--blue);transform:rotate(-14deg);transform-origin:top"></div>
+      <div style="position:absolute;left:70mm;top:-4mm;width:7mm;height:40mm;background:var(--blue);transform:rotate(14deg);transform-origin:top"></div>
+      <div style="position:absolute;left:48.5mm;top:30mm;width:13mm;height:9mm;border-radius:2mm;background:#B9C4CF"></div>
+      <div class="sh" style="position:absolute;left:25mm;top:37mm;width:60mm;height:90mm;background:#fff;border-radius:3mm;overflow:hidden">
+        <div style="height:28mm;background:var(--blue);position:relative;overflow:hidden">
+          <svg style="position:absolute;right:-10mm;top:-10mm;width:40mm;height:40mm;fill:none;stroke:rgba(255,255,255,.14);stroke-width:1.2"><use href="#plus"/></svg>
+          <img src="img/logo-mono-white.png" style="position:absolute;left:5mm;top:6mm;width:36mm">
+        </div>
+        <div style="position:absolute;left:50%;top:18mm;transform:translateX(-50%);width:24mm;height:24mm;border-radius:50%;border:1.2mm solid #fff;background:linear-gradient(135deg,#0068B5,#6BCB2D);box-shadow:0 1mm 3mm rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center;font:600 13pt 'Lexend';color:#fff;letter-spacing:.04em">AM</div>
+        <div style="position:absolute;left:0;right:0;top:46mm;text-align:center">
+          <div class="lx" style="font-size:12pt;font-weight:600">Alex Morgan</div>
+          <div class="lx" style="font-size:6.5pt;color:var(--teal);font-weight:600;letter-spacing:.2em;margin-top:1mm">REGISTERED NURSE</div>
+          <div style="display:flex;justify-content:center;gap:2mm;margin-top:4mm"><span class="tag" style="background:#E8F7DC;color:#2F7A0E">✓ Vetted</span><span class="tag sup">Credential-checked</span></div>
+        </div>
+        <div style="position:absolute;left:0;right:0;bottom:0;height:9mm;background:var(--ink);display:flex;align-items:center;justify-content:center"><span class="lx" style="font-size:5pt;color:#fff;letter-spacing:.3em">CARE BEYOND TOMORROW</span></div>
+      </div>
+      <div class="cap" style="position:absolute;left:5mm;bottom:4mm">Staff ID badge · CR80 portrait · illustrative name</div>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">20</span></div>
+</section>
+
+<!-- ============ 21 DIGITAL: WEBSITE ============ -->
+<section class="page" style="background:linear-gradient(160deg,#EAF2F9 0%,#F6F9FC 70%)">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>07</b>Applications</div></div>
+  <div class="body">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end">
+      <div><div class="eyebrow">Digital Brand Applications</div><div class="title">Website &amp; mobile</div></div>
+      <p class="small" style="width:96mm;text-align:right">Light, open layouts; Lexend headlines; one primary blue action and one secondary outline action per view.</p>
+    </div>
+    <div class="rule"></div>
+    <!-- browser -->
+    <div class="sh" style="position:absolute;left:0;top:30mm;width:200mm;height:112mm;background:#fff;border-radius:2.5mm;overflow:hidden">
+      <div style="height:7mm;background:#EEF2F6;display:flex;align-items:center;gap:1.6mm;padding:0 4mm"><span style="width:2mm;height:2mm;border-radius:50%;background:#F26B5E"></span><span style="width:2mm;height:2mm;border-radius:50%;background:#F5BE4F"></span><span style="width:2mm;height:2mm;border-radius:50%;background:#62C554"></span><span style="margin-left:6mm;background:#fff;border-radius:3mm;padding:.6mm 4mm;font-size:5.5pt;color:var(--muted);width:80mm">mediline.ca</span></div>
+      <div style="height:13mm;display:flex;align-items:center;justify-content:space-between;padding:0 8mm;border-bottom:.25mm solid var(--line)">
+        <img src="img/logo-primary.png" style="height:8mm">
+        <div style="display:flex;gap:6mm;align-items:center;font:500 6pt 'Lexend';color:var(--ink)"><span>Home</span><span>About</span><span>Services</span><span>Contact</span><span style="background:var(--blue);color:#fff;padding:1.6mm 4mm;border-radius:4mm;font-weight:600">Book Consultation</span></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;height:72mm">
+        <div style="padding:10mm 8mm 0 10mm">
+          <div style="display:flex;align-items:center;gap:2mm"><div style="width:6mm;height:.4mm;background:var(--teal)"></div><span class="lx" style="font-size:5.2pt;font-weight:600;letter-spacing:.24em;color:var(--teal)">CANADA-WIDE HEALTHCARE STAFFING</span></div>
+          <div class="lx" style="font-size:17pt;font-weight:600;line-height:1.1;margin:3mm 0;letter-spacing:-.01em">Healthcare Staffing Built Around Your <span style="color:var(--blue)">Facility’s Needs</span></div>
+          <p style="font-size:6.6pt;line-height:1.55;margin-bottom:4mm">We help long-term care homes, retirement residences, and hospitals fill gaps in scheduling with vetted professionals — on a temporary, permanent, or contract basis, anywhere in Canada.</p>
+          <div style="display:flex;gap:2.5mm"><span class="lx" style="background:var(--green);color:var(--ink);font-size:6pt;font-weight:600;padding:2mm 4.5mm;border-radius:4mm">Request Staff</span><span class="lx" style="border:.3mm solid var(--blue);color:var(--blue);font-size:6pt;font-weight:600;padding:2mm 4.5mm;border-radius:4mm">Book Consultation</span></div>
+        </div>
+        <div style="position:relative;margin:6mm 8mm 0 0;border-radius:3mm;background:url(img/hero.jpg) center/cover">
+          <div style="position:absolute;left:-6mm;bottom:6mm;background:#fff;border-radius:2mm;padding:2.5mm 3.5mm;display:flex;gap:2mm;align-items:center" class="sh"><svg style="width:6mm;height:6mm;color:var(--blue)"><use href="#i-clock"/></svg><div><div class="lx" style="font-size:6pt;font-weight:600">24/7 Availability</div><div style="font-size:5pt;color:var(--muted)">Around-the-clock support</div></div></div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);background:var(--mist);height:20mm;padding:6mm 10mm;gap:5mm">
+        <div style="display:flex;gap:2mm"><svg style="width:6mm;height:6mm;flex:none;color:var(--blue)"><use href="#i-shield"/></svg><div><div class="lx" style="font-size:6pt;font-weight:600">Quality Assured</div><div style="font-size:5pt;color:var(--slate)">Licensed &amp; insured care</div></div></div>
+        <div style="display:flex;gap:2mm"><svg style="width:6mm;height:6mm;flex:none;color:var(--blue)"><use href="#i-clock"/></svg><div><div class="lx" style="font-size:6pt;font-weight:600">24/7 Availability</div><div style="font-size:5pt;color:var(--slate)">Around-the-clock support</div></div></div>
+        <div style="display:flex;gap:2mm"><svg style="width:6mm;height:6mm;flex:none;color:var(--blue)"><use href="#i-badge"/></svg><div><div class="lx" style="font-size:6pt;font-weight:600">Vetted Staff</div><div style="font-size:5pt;color:var(--slate)">Compliance-verified files</div></div></div>
+        <div style="display:flex;gap:2mm"><svg style="width:6mm;height:6mm;flex:none;color:var(--blue)"><use href="#i-pin"/></svg><div><div class="lx" style="font-size:6pt;font-weight:600">Nationwide Coverage</div><div style="font-size:5pt;color:var(--slate)">Rapid shift fulfillment</div></div></div>
+      </div>
+    </div>
+    <!-- phone -->
+    <div style="position:absolute;left:212mm;top:22mm;width:56mm;height:124mm;background:#111A24;border-radius:9mm;padding:2.4mm" class="sh">
+      <div style="width:100%;height:100%;background:#fff;border-radius:7mm;overflow:hidden;position:relative">
+        <div style="position:absolute;left:50%;top:2mm;transform:translateX(-50%);width:16mm;height:4mm;border-radius:3mm;background:#111A24;z-index:3"></div>
+        <div style="height:16mm;display:flex;align-items:flex-end;justify-content:space-between;padding:0 4mm 2.5mm;border-bottom:.25mm solid var(--line)"><img src="img/logo-primary.png" style="height:6.5mm"><div style="width:5mm;display:grid;gap:.8mm"><span style="height:.45mm;background:var(--ink)"></span><span style="height:.45mm;background:var(--ink)"></span><span style="height:.45mm;background:var(--ink)"></span></div></div>
+        <div style="height:36mm;background:url(img/nursing.jpg) center/cover"></div>
+        <div style="padding:4mm">
+          <div class="lx" style="font-size:4.6pt;font-weight:600;letter-spacing:.22em;color:var(--teal)">ABOUT MEDILINE</div>
+          <div class="lx" style="font-size:9.5pt;font-weight:600;line-height:1.15;margin:1.5mm 0 2mm">Dedicated To Keeping Your Floors Covered</div>
+          <p style="font-size:5.4pt;line-height:1.5;margin-bottom:3mm">A trusted healthcare staffing partner focused on long-term care, retirement, and hospital settings.</p>
+          <div style="display:grid;gap:1.6mm">
+            <div style="display:flex;gap:1.5mm;align-items:center;font-size:5.2pt;color:var(--ink)"><svg style="width:3.4mm;height:3.4mm;color:var(--blue)"><use href="#i-shield"/></svg>Vetted, ready-to-work professionals</div>
+            <div style="display:flex;gap:1.5mm;align-items:center;font-size:5.2pt;color:var(--ink)"><svg style="width:3.4mm;height:3.4mm;color:var(--blue)"><use href="#i-clip"/></svg>Compliance you can hand to inspectors</div>
+            <div style="display:flex;gap:1.5mm;align-items:center;font-size:5.2pt;color:var(--ink)"><svg style="width:3.4mm;height:3.4mm;color:var(--blue)"><use href="#i-pin"/></svg>Nationwide recruiter network</div>
+          </div>
+          <div class="lx" style="margin-top:4mm;background:var(--blue);color:#fff;font-size:6pt;font-weight:600;text-align:center;padding:2.2mm;border-radius:4mm">Request Staff</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">21</span></div>
+</section>
+
+<!-- ============ 22 SOCIAL ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>07</b>Applications</div></div>
+  <div class="body">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end">
+      <div><div class="eyebrow">Social Media</div><div class="title">Posts, avatar &amp; cover</div></div>
+      <p class="small" style="width:110mm;text-align:right">Every post carries the logo or symbol in a consistent corner, one clear message, and real photography or a brand-colour field. Copy is drawn from mediline.ca.</p>
+    </div>
+    <div class="rule"></div>
+    <div style="display:grid;grid-template-columns:repeat(3,62mm) 1fr;gap:5mm">
+      <!-- post 1 photo -->
+      <div class="sh" style="height:62mm;border-radius:2mm;overflow:hidden;position:relative;background:url(img/nursing.jpg) 30% center/cover">
+        <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,52,100,.92) 0%,rgba(0,52,100,.35) 50%,rgba(0,52,100,0) 68%,rgba(0,40,80,.55) 100%)"></div>
+        <img src="img/logo-mono-white.png" style="position:absolute;left:4mm;top:4mm;width:22mm">
+        <div style="position:absolute;left:4.5mm;right:4.5mm;bottom:4.5mm">
+          <div class="lx" style="font-size:13pt;font-weight:600;color:#fff;line-height:1.08">Keep every shift <span style="color:var(--fresh)">covered.</span></div>
+          <div style="font-size:5.6pt;color:rgba(255,255,255,.85);margin-top:1.5mm">A coordinator responds within one business hour.</div>
+        </div>
+      </div>
+      <!-- post 2 brand field -->
+      <div class="sh" style="height:62mm;border-radius:2mm;overflow:hidden;position:relative;background:var(--blue)">
+        <svg style="position:absolute;right:-16mm;bottom:-16mm;width:60mm;height:60mm;fill:none;stroke:rgba(255,255,255,.14);stroke-width:1.2"><use href="#plus"/></svg>
+        <img src="img/symbol-mono-white.png" style="position:absolute;left:5mm;top:5mm;height:8mm">
+        <div style="position:absolute;left:5mm;right:5mm;top:20mm">
+          <div class="lx" style="font-size:5pt;font-weight:600;letter-spacing:.22em;color:var(--fresh)">HOW IT WORKS · 03</div>
+          <div class="lx" style="font-size:12pt;font-weight:600;color:#fff;line-height:1.12;margin-top:2mm">Documents before day one.</div>
+          <div style="font-size:5.8pt;color:rgba(255,255,255,.82);margin-top:2mm;line-height:1.5">Certifications, immunization records and clearances are submitted to you before your new staff member arrives.</div>
+        </div>
+        <div style="position:absolute;left:5mm;bottom:4mm;font:500 4.8pt 'Lexend';color:rgba(255,255,255,.7);letter-spacing:.14em">MEDILINE.CA</div>
+      </div>
+      <!-- post 3 quote-ish service -->
+      <div class="sh" style="height:62mm;border-radius:2mm;overflow:hidden;position:relative;background:#fff">
+        <div style="height:33mm;background:url(img/medication.jpg) center/cover"></div>
+        <div style="padding:3.5mm 4.5mm">
+          <div class="lx" style="font-size:4.8pt;font-weight:600;letter-spacing:.22em;color:var(--teal)">OUR SERVICES</div>
+          <div class="lx" style="font-size:10pt;font-weight:600;line-height:1.1;margin:1.2mm 0">Medication Management</div>
+          <div style="font-size:5.4pt;line-height:1.45;color:var(--slate)">Expert oversight of dosing, timing and monitoring — around the clock.</div>
+        </div>
+        <img src="img/symbol.png" style="position:absolute;right:3.5mm;bottom:3.5mm;height:6.5mm">
+        <div style="position:absolute;left:0;right:0;bottom:0;height:1mm;background:var(--grad)"></div>
+      </div>
+      <!-- avatar -->
+      <div style="display:flex;flex-direction:column;gap:4mm;justify-content:center;align-items:center">
+        <div class="sh" style="width:30mm;height:30mm;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center"><img src="img/symbol.png" style="height:18mm"></div>
+        <div class="cap" style="text-align:center">Profile avatar<br>Symbol on White</div>
+      </div>
+    </div>
+    <!-- cover banner -->
+    <div class="sh" style="margin-top:6mm;height:42mm;border-radius:2mm;overflow:hidden;position:relative;background:var(--ink)">
+      <div style="position:absolute;right:0;top:0;bottom:0;width:46%;background:url(img/hero.jpg) center 28%/cover"></div>
+      <div style="position:absolute;right:0;top:0;bottom:0;width:46%;background:linear-gradient(90deg,var(--ink) 0%,rgba(31,45,61,0) 40%)"></div>
+      
+      <img src="img/logo-reverse.png" style="position:absolute;left:10mm;top:8mm;width:52mm">
+      <div style="position:absolute;left:76mm;top:10mm;width:72mm">
+        <div class="lx" style="font-size:12pt;font-weight:600;color:#fff;line-height:1.15">Vetted professionals. Inspector-ready files. Shifts that never go unfilled.</div>
+        <div style="font-size:6.5pt;color:rgba(255,255,255,.7);margin-top:2mm">Long-term care · Retirement · Hospitals — anywhere in Canada</div>
+      </div>
+      <span class="cap" style="position:absolute;left:10mm;bottom:4mm;color:rgba(255,255,255,.5)">LinkedIn company cover · 1128 × 191 px</span>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">22</span></div>
+</section>
+
+<!-- ============ 23 MARKETING ============ -->
+<section class="page" style="background:linear-gradient(160deg,#EDF6E6 0%,#F5F8FB 55%,#EAF2F9 100%)">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>07</b>Applications</div></div>
+  <div class="body">
+    <div class="eyebrow">Marketing Applications</div>
+    <div class="title">Flyer, roll-up &amp; print ad</div>
+    <div class="rule"></div>
+    <!-- flyer A4 portrait 0.42 -> 88 x 125 -->
+    <div class="sh" style="position:absolute;left:0;top:30mm;width:88mm;height:125mm;background:#fff;overflow:hidden;border-radius:.6mm">
+      <div style="height:62mm;background:url(img/hero.jpg) center 25%/cover;position:relative">
+        <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,75,141,.85) 0%,rgba(0,75,141,0) 55%,rgba(0,50,95,0) 72%,rgba(0,50,95,.6) 100%)"></div>
+        <img src="img/logo-mono-white.png" style="position:absolute;left:6mm;top:5mm;width:30mm">
+        <div class="lx" style="position:absolute;left:6mm;right:6mm;bottom:5mm;font-size:14pt;font-weight:600;color:#fff;line-height:1.08">From request to reliable coverage.</div>
+      </div>
+      <div style="padding:5mm 6mm">
+        <div style="display:grid;gap:2.6mm">
+          <div style="display:flex;gap:2.5mm"><span class="lx" style="font-size:7pt;font-weight:600;color:var(--blue)">01</span><div><div class="lx" style="font-size:6.6pt;font-weight:600">Tell us what you need</div><div style="font-size:5.3pt;color:var(--slate)">Position, headcount and timeline.</div></div></div>
+          <div style="display:flex;gap:2.5mm"><span class="lx" style="font-size:7pt;font-weight:600;color:var(--blue)">02</span><div><div class="lx" style="font-size:6.6pt;font-weight:600">We match from vetted pools</div><div style="font-size:5.3pt;color:var(--slate)">Fit to your acuity, culture and schedule.</div></div></div>
+          <div style="display:flex;gap:2.5mm"><span class="lx" style="font-size:7pt;font-weight:600;color:var(--blue)">03</span><div><div class="lx" style="font-size:6.6pt;font-weight:600">Documents before day one</div><div style="font-size:5.3pt;color:var(--slate)">Certifications and clearances, in advance.</div></div></div>
+          <div style="display:flex;gap:2.5mm"><span class="lx" style="font-size:7pt;font-weight:600;color:var(--blue)">04</span><div><div class="lx" style="font-size:6.6pt;font-weight:600">Onboarding &amp; weekly check-ins</div><div style="font-size:5.3pt;color:var(--slate)">Ready for shift one, monitored after.</div></div></div>
+        </div>
+      </div>
+      <div style="position:absolute;left:0;right:0;bottom:0;height:13mm;background:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:0 6mm"><span class="lx" style="font-size:6.5pt;color:#fff;font-weight:600">mediline.ca</span><span class="lx" style="font-size:5.5pt;background:var(--green);color:var(--ink);font-weight:600;padding:1.4mm 3.5mm;border-radius:3mm">Book Consultation</span></div>
+    </div>
+    <!-- roll-up 85x200 -> 0.6 => 51 x 127 -->
+    <div style="position:absolute;left:100mm;top:24mm;width:56mm;height:136mm">
+      <div class="sh" style="position:absolute;left:2.5mm;top:0;width:51mm;height:128mm;background:#fff;overflow:hidden">
+        <div style="height:4mm;background:var(--grad)"></div>
+        <img src="img/logo-primary.png" style="width:40mm;margin:7mm auto 0">
+        <div class="lx" style="font-size:11pt;font-weight:600;line-height:1.12;text-align:center;padding:0 4mm;margin-top:7mm">Healthcare staffing built around <span style="color:var(--blue)">your facility.</span></div>
+        <div style="margin:6mm 4mm 0;height:52mm;border-radius:2mm;background:url(img/nursing.jpg) 30% center/cover"></div>
+        <div style="display:flex;justify-content:center;gap:4mm;margin-top:5mm">
+          <svg style="width:6mm;height:6mm;color:var(--blue)"><use href="#i-shield"/></svg><svg style="width:6mm;height:6mm;color:var(--blue)"><use href="#i-clock"/></svg><svg style="width:6mm;height:6mm;color:var(--blue)"><use href="#i-pin"/></svg>
+        </div>
+        <div style="position:absolute;left:0;right:0;bottom:0;height:13mm;background:var(--blue);display:flex;align-items:center;justify-content:center"><span class="lx" style="font-size:6pt;color:#fff;letter-spacing:.2em;font-weight:500">MEDILINE.CA</span></div>
+      </div>
+      <div style="position:absolute;left:0;top:127mm;width:56mm;height:4mm;border-radius:1mm;background:linear-gradient(180deg,#C9D2DB,#9AA6B2)"></div>
+      <div style="position:absolute;left:24mm;top:131mm;width:8mm;height:2mm;background:#9AA6B2"></div>
+    </div>
+    <!-- print ad half page -->
+    <div class="sh" style="position:absolute;left:170mm;top:30mm;width:95mm;height:64mm;background:var(--ink);overflow:hidden;border-radius:.6mm">
+      <div style="position:absolute;right:0;top:0;bottom:0;width:42mm;background:url(img/post.jpg) 40% center/cover"></div>
+      <div style="position:absolute;right:0;top:0;bottom:0;width:42mm;background:linear-gradient(90deg,var(--ink),rgba(31,45,61,0) 45%)"></div>
+      <div style="position:absolute;left:6mm;top:6mm;width:56mm">
+        <div class="lx" style="font-size:5pt;font-weight:600;letter-spacing:.24em;color:var(--fresh)">FOR DIRECTORS OF CARE</div>
+        <div class="lx" style="font-size:12.5pt;font-weight:600;color:#fff;line-height:1.1;margin:2mm 0">No care home should lose sleep over tomorrow’s schedule.</div>
+        <div style="font-size:5.8pt;color:rgba(255,255,255,.75);line-height:1.5">Vetted, credential-checked professionals — temporary, permanent or contract, anywhere in Canada.</div>
+      </div>
+      <img src="img/logo-reverse.png" style="position:absolute;left:6mm;bottom:5mm;width:30mm">
+    </div>
+    <div style="position:absolute;left:170mm;top:100mm;width:95mm">
+      <div class="cap" style="margin-bottom:2mm;color:var(--blue)">Campaign principles</div>
+      <ul class="list small">
+        <li>Lead with one benefit the facility leader feels: coverage, compliance or calm.</li>
+        <li>Pair a Lexend headline with real photography; keep body copy short.</li>
+        <li>One call to action per piece: <i>Request Staff</i> or <i>Book Consultation</i>.</li>
+        <li>Always close with the logo and mediline.ca.</li>
+      </ul>
+      <div class="cap" style="margin-top:3mm;font-size:5.8pt">A4 flyer · 850 × 2000 mm roll-up · Half-page ad</div>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">23</span></div>
+</section>
+
+<!-- ============ 24 BRAND IN PRACTICE ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>07</b>Applications</div></div>
+  <div class="body" style="display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:100%;gap:6mm">
+    <div style="display:flex;flex-direction:column;min-height:0">
+      <div class="eyebrow">Brand in Practice</div>
+      <div class="title">Environment &amp; repeat</div>
+      <div class="rule"></div>
+      <!-- reception wall -->
+      <div style="flex:1;border-radius:3mm;overflow:hidden;position:relative;background:linear-gradient(180deg,#E9EDF1 0%,#DDE3E9 72%,#B9A58D 72%,#A8937A 100%)">
+        <div style="position:absolute;left:0;right:0;top:72%;height:2mm;background:rgba(0,0,0,.08)"></div>
+        <!-- wall panel -->
+        <div style="position:absolute;left:12%;right:12%;top:12%;height:48%;background:#fff;border-radius:1.5mm;box-shadow:0 2mm 4mm rgba(0,0,0,.12),0 0 0 .3mm rgba(0,0,0,.04);display:flex;align-items:center;justify-content:center">
+          <img src="img/logo-primary.png" style="width:78%">
+        </div>
+        
+        <!-- desk -->
+        <div style="position:absolute;left:22%;right:22%;top:63%;height:22%;background:var(--ink);border-radius:1mm 1mm 0 0;box-shadow:0 3mm 4mm rgba(0,0,0,.2)"><div style="height:1.4mm;background:var(--grad)"></div><img src="img/symbol-mono-white.png" style="height:7mm;margin:3.5mm auto 0;opacity:.95"></div>
+        <span class="cap" style="position:absolute;left:4mm;bottom:3mm;color:rgba(255,255,255,.85)">Reception signage · dimensional logo on white panel</span>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(5,minmax(0,1fr));gap:0;border-radius:3mm;overflow:hidden;min-height:0">
+      <!-- checker -->
+      <div style="background:#fff;display:flex;align-items:center;justify-content:center"><img src="img/logo-primary.png" style="width:80%"></div>
+      <div style="background:var(--blue);display:flex;align-items:center;justify-content:center"><img src="img/logo-mono-white.png" style="width:80%"></div>
+      <div style="background:#fff;display:flex;align-items:center;justify-content:center"><img src="img/logo-primary.png" style="width:80%"></div>
+      <div style="background:var(--ink);display:flex;align-items:center;justify-content:center"><img src="img/logo-reverse.png" style="width:80%"></div>
+      <div style="background:#fff;display:flex;align-items:center;justify-content:center"><img src="img/symbol.png" style="height:20mm"></div>
+      <div style="background:var(--blue);display:flex;align-items:center;justify-content:center"><img src="img/logo-mono-white.png" style="width:80%"></div>
+      <div style="background:#fff;display:flex;align-items:center;justify-content:center"><img src="img/logo-primary.png" style="width:80%"></div>
+      <div style="background:var(--green);display:flex;align-items:center;justify-content:center"><img src="img/symbol-mono-white.png" style="height:20mm"></div>
+      <div style="background:#fff;display:flex;align-items:center;justify-content:center"><img src="img/logo-primary.png" style="width:80%"></div>
+      <div style="background:var(--blue);display:flex;align-items:center;justify-content:center"><img src="img/logo-mono-white.png" style="width:80%"></div>
+      <div style="background:var(--mist);display:flex;align-items:center;justify-content:center"><img src="img/logo-primary.png" style="width:80%"></div>
+      <div style="background:var(--ink);display:flex;align-items:center;justify-content:center"><img src="img/logo-reverse.png" style="width:80%"></div>
+      <div style="background:#fff;display:flex;align-items:center;justify-content:center"><img src="img/logo-primary.png" style="width:80%"></div>
+      <div style="background:var(--blue);display:flex;align-items:center;justify-content:center"><img src="img/symbol-mono-white.png" style="height:20mm"></div>
+      <div style="background:#fff;display:flex;align-items:center;justify-content:center"><img src="img/logo-primary.png" style="width:80%"></div>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">24</span></div>
+</section>
+
+<!-- ============ 25 GUIDELINES ============ -->
+<section class="page">
+  <div class="hdr"><img src="img/logo-primary.png"><div class="sec"><b>08</b>Guidelines &amp; Assets</div></div>
+  <div class="body">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end">
+      <div><div class="eyebrow">Brand Usage Guidelines</div><div class="title">Ten rules for a consistent Mediline</div></div>
+      <p class="small" style="width:96mm;text-align:right">When in doubt, choose the simpler option: more white space, fewer colours, one message.</p>
+    </div>
+    <div class="rule"></div>
+    <style>.rl{display:grid;grid-template-columns:13mm 1fr;padding:5.6mm 0;border-bottom:.25mm solid var(--line)}.rl .n{font:600 15pt 'Lexend';color:var(--blue);line-height:1.1}.rl h4{font:600 10.5pt 'Lexend';margin-bottom:1mm}.rl p{font-size:8.8pt;line-height:1.45}</style>
+    <div style="display:grid;grid-template-columns:1fr 1fr;column-gap:12mm">
+      <div>
+        <div class="rl"><div class="n">01</div><div><h4>Use master artwork only</h4><p>Download logos from the official asset folder. Never recreate, trace or screenshot them.</p></div></div>
+        <div class="rl"><div class="n">02</div><div><h4>Match variant to background</h4><p>Primary on light, Reverse on Ink, Mono white on brand colour or dark imagery.</p></div></div>
+        <div class="rl"><div class="n">03</div><div><h4>Protect the clear space</h4><p>Keep 1X — the cap height of the “M” — free on all sides.</p></div></div>
+        <div class="rl"><div class="n">04</div><div><h4>Respect minimum sizes</h4><p>40 mm / 240 px for the full logo; switch to the symbol below that.</p></div></div>
+        <div class="rl" style="border:0"><div class="n">05</div><div><h4>Lead with Blue, accent with Green</h4><p>Follow the 55 / 20 / 13 / 8 / 4 colour proportion and the gradient-as-accent rule.</p></div></div>
+      </div>
+      <div>
+        <div class="rl"><div class="n">06</div><div><h4>Check contrast</h4><p>Body text must reach 4.5 : 1. Never set white text on Leaf Green or Sky Blue.</p></div></div>
+        <div class="rl"><div class="n">07</div><div><h4>Two typefaces only</h4><p>Lexend for headings, Source Sans 3 for everything else. Fallback: Arial.</p></div></div>
+        <div class="rl"><div class="n">08</div><div><h4>Real, respectful imagery</h4><p>Natural light, real care moments, consent for every identifiable resident.</p></div></div>
+        <div class="rl"><div class="n">09</div><div><h4>Speak like a coordinator</h4><p>Clear, warm and direct. Promise only what operations can deliver.</p></div></div>
+        <div class="rl" style="border:0"><div class="n">10</div><div><h4>Approve new applications</h4><p>Proposed variants and new formats should be signed off by Mediline before release.</p></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="ftr"><span>MEDILINE · BRAND IDENTITY GUIDELINES</span><span class="pn">25</span></div>
+</section>
+
+<!-- ============ 26 CLOSING ============ -->
+<section class="page" style="background:#fff">
+  <div style="position:absolute;inset:0;background:radial-gradient(120mm 90mm at 85% 15%,rgba(41,168,224,.10),transparent 70%),radial-gradient(110mm 80mm at 10% 95%,rgba(107,203,45,.12),transparent 70%)"></div>
+  <svg style="position:absolute;right:-30mm;top:-30mm;width:120mm;height:120mm;fill:none;stroke:rgba(0,104,181,.07);stroke-width:.4"><use href="#plus"/></svg>
+  <svg style="position:absolute;left:-26mm;bottom:-34mm;width:100mm;height:100mm;fill:none;stroke:rgba(107,203,45,.14);stroke-width:.5"><use href="#plus"/></svg>
+  <img src="img/logo-primary.png" style="position:absolute;left:50%;top:40mm;width:170mm;transform:translateX(-50%)">
+  <div style="position:absolute;left:0;right:0;top:113mm;text-align:center">
+    <p class="lead" style="width:150mm;margin:0 auto;font-size:10.5pt">Thank you for helping keep Mediline clear, consistent and caring — in every shift, every document and every conversation.</p>
+  </div>
+  <div style="position:absolute;left:50%;transform:translateX(-50%);top:135mm;display:flex;flex-direction:column;align-items:center;gap:3mm">
+    <div class="small" style="color:var(--slate)">Logo files, variants and brand assets:</div>
+    <a href="https://drive.google.com/drive/folders/1syRI6Wd7G0WnIIuoroCFrQR_cAq2sujz?usp=sharing" style="text-decoration:none;display:flex;align-items:center;gap:3mm;background:linear-gradient(90deg,#0068B5,#004B8D);color:#fff;padding:4.2mm 9mm 4.2mm 5mm;border-radius:12mm;box-shadow:0 2mm 5mm rgba(0,75,141,.28)">
+      <span style="width:9mm;height:9mm;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center"><svg style="width:5mm;height:5mm;color:var(--ink)"><use href="#i-down"/></svg></span>
+      <span class="lx" style="font-size:11pt;font-weight:600;letter-spacing:.12em">DOWNLOAD BRAND ASSETS</span>
+    </a>
+    <div style="font-size:6.5pt;color:var(--muted)">Opens the official Mediline brand assets folder on Google Drive</div>
+  </div>
+  <div style="position:absolute;left:16mm;right:16mm;bottom:10mm;display:flex;justify-content:space-between;align-items:center" class="cap"><span>Mediline Healthcare Solutions Inc.</span><span>care@mediline.ca &nbsp;·&nbsp; mediline.ca</span><span>Brand Identity Guidelines · Edition 1.0 · 2026</span></div>
+  <div class="bar" style="height:2.4mm"></div>
+</section>
+
+</body>
+</html>

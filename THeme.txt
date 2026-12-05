@@ -1,0 +1,79 @@
+Mediline Brand Color Palette
+Primary Blue
+
+Trust • Reliability • Professional Healthcare
+
+Primary Blue: #0068B5
+Dark Blue: #004B8D
+Light Blue: #29A8E0
+Primary Green
+
+Health • Healing • Growth
+
+Primary Green: #6BCB2D
+Dark Green: #4DAA1A
+Light Green: #8EDB4F
+Supporting Colors
+White
+Pure White: #FFFFFF
+Soft White: #F8FBFC
+Text Colors
+Heading Color: #1F2D3D
+Body Text: #5B6777
+Light Text: #8A97A8
+Website Gradient
+Hero Gradient
+background: linear-gradient(
+135deg,
+#0068B5 0%,
+#29A8E0 50%,
+#6BCB2D 100%
+);
+Button Gradient
+background: linear-gradient(
+90deg,
+#0068B5,
+#6BCB2D
+);
+Recommended Usage
+60% White
+Backgrounds
+Content sections
+Cards
+30% Blue
+Headings
+CTA buttons
+Navigation
+Icons
+10% Green
+Highlights
+Statistics
+Hover states
+Success indicators
+Accent graphics
+Tailwind Variables
+--primary-blue: #0068B5;
+--primary-green: #6BCB2D;
+--dark-blue: #004B8D;
+--light-blue: #29A8E0;
+--dark-green: #4DAA1A;
+--light-green: #8EDB4F;
+--heading: #1F2D3D;
+--text: #5B6777;
+--white: #FFFFFF;
+--soft-white: #F8FBFC;
+Premium Mediline Palette (Recommended)
+
+This combination gives Mediline a:
+
+Hospital-grade trust (Blue)
+Wellness & healthcare feel (Green)
+Clean medical appearance (White)
+Modern Canadian healthcare brand identity
+
+Primary: #0068B5
+Secondary: #6BCB2D
+Background: #FFFFFF
+Text: #1F2D3D
+
+This palette will work extremely well across the logo, website, social media, brochures, business cards, and healthcare staffing marketing materials.

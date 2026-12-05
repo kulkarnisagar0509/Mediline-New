@@ -1,0 +1,191 @@
+@import 'tailwindcss';
+
+/* ==========================================================================
+   Mediline Design Tokens
+   Shape system (documented rule): buttons = pill, cards = 16px, inputs = 12px
+   Accent system: green is the single accent (highlights, stats, success),
+   blue is the structural brand color (nav, headings on brand, primary CTAs).
+   Theme: light mode locked. Brand mandates a 60% white composition.
+   ========================================================================== */
+@theme {
+  /* Brand palette */
+  --color-med-blue: #0068b5;
+  --color-med-blue-dark: #004b8d;
+  --color-med-blue-light: #29a8e0;
+  --color-med-green: #6bcb2d;
+  --color-med-green-dark: #4daa1a;
+  --color-med-green-light: #8edb4f;
+  --color-med-white: #ffffff;
+  --color-med-soft: #f8fbfc;
+
+  /* Text scale */
+  --color-ink: #1f2d3d;
+  --color-ink-body: #5b6777;
+  --color-ink-muted: #8a97a8;
+
+  /* Semantic aliases (shadcn-style hooks) */
+  --color-primary: #0068b5;
+  --color-primary-dark: #004b8d;
+  --color-accent: #4daa1a;
+  --color-accent-light: #6bcb2d;
+  --color-background: #ffffff;
+  --color-surface: #f8fbfc;
+  --color-line: #e4ecf3;
+  --color-heading: #1f2d3d;
+  --color-body: #5b6777;
+
+  /* Typography */
+  --font-display: 'Lexend Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+
+  /* Radii (shape lock) */
+  --radius-card: 1rem;
+  --radius-field: 0.75rem;
+
+  /* Elevation, tinted to the page hue (no pure-black shadows on light bg) */
+  --shadow-card: 0 1px 2px rgba(31, 45, 61, 0.05), 0 8px 24px rgba(31, 45, 61, 0.06);
+  --shadow-lift: 0 2px 4px rgba(31, 45, 61, 0.06), 0 16px 48px rgba(0, 75, 141, 0.1);
+  --shadow-glass: 0 8px 32px rgba(0, 75, 141, 0.12);
+  --shadow-hover: 0 4px 8px rgba(31, 45, 61, 0.06), 0 20px 56px rgba(0, 104, 181, 0.12);
+  --shadow-glow-blue: 0 0 20px rgba(0, 104, 181, 0.15);
+  --shadow-glow-green: 0 0 20px rgba(107, 203, 45, 0.2);
+}
+
+/* Self-hosted fonts (no Google Fonts <link> in production):
+   family faces are declared by @fontsource packages imported in main.jsx */
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  body {
+    @apply bg-white font-body text-body antialiased;
+    font-feature-settings: 'ss01' on;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-heading;
+    text-wrap: balance;
+  }
+}
+
+::selection {
+  background: #d6f0be;
+  color: #1f2d3d;
+}
+
+/* Focus discipline: visible, brand-colored, never removed */
+:where(a, button, input, textarea, select, [tabindex]):focus-visible {
+  outline: 2px solid #0068b5;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Keyboard-accessible skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  z-index: 100;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  padding: 0.6rem 1rem;
+  background: #0068b5;
+  color: #fff;
+  border-radius: 0.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Glass panel (web glassmorphism approximation; solid fallback for
+   reduced transparency is handled via component classes) */
+.glass-panel {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(248, 251, 252, 0.82));
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), var(--shadow-glass);
+}
+
+.glass-dark {
+  background: linear-gradient(135deg, rgba(0, 75, 141, 0.55), rgba(0, 104, 181, 0.38));
+  backdrop-filter: blur(24px) saturate(150%);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 16px 48px rgba(0, 30, 60, 0.25);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .glass-dark {
+    background: rgba(0, 75, 141, 0.92);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+/* Accordion animations (Radix data-state driven) */
+[data-slot="accordion-content"] {
+  overflow: hidden;
+}
+@keyframes accordion-down {
+  from { height: 0; opacity: 0; }
+  to { height: var(--radix-accordion-content-height); opacity: 1; }
+}
+@keyframes accordion-up {
+  from { height: var(--radix-accordion-content-height); opacity: 1; }
+  to { height: 0; opacity: 0; }
+}
+
+/* Premium card hover utility */
+.hover-lift {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Subtle glow on interactive elements */
+.glow-blue:hover {
+  box-shadow: var(--shadow-glow-blue);
+}
+.glow-green:hover {
+  box-shadow: var(--shadow-glow-green);
+}
+
+/* Marquee (kept for potential future use) */
+.marquee-track {
+  animation: marquee 42s linear infinite;
+}
+.marquee-mask {
+  mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent);
+}
+.marquee-wrap:hover .marquee-track {
+  animation-play-state: paused;
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
