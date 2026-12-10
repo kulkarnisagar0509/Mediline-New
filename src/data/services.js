@@ -14,6 +14,8 @@ import {
   FootprintsIcon,
   BriefcaseMedicalIcon,
   BrainIcon,
+  TabletsIcon,
+  MicroscopeIcon,
 } from 'lucide-react'
 
 /**
@@ -224,6 +226,27 @@ const SERVICES = [
     roles: ['Pharmacists', 'Pharmacy Technicians', 'Pharmacy Assistants'],
   },
   {
+    slug: 'pharmacy-assistant-staffing',
+    name: 'Pharmacy Assistant Staffing',
+    icon: TabletsIcon,
+    body: 'Pharmacy assistants handle intake, counting, labelling, inventory, and the front counter, so your pharmacists and technicians can keep up with prescriptions and counselling.',
+    // TODO: replace with a dedicated pharmacy-assistant photo (900x560, webp ≤ 200 KB).
+    image: '/pharmacy.jpg',
+    alt: 'Pharmacy assistant working at a pharmacy counter',
+    overview: [
+      'When the counter is busy, pharmacists and technicians end up doing work an assistant could handle. Mediline places pharmacy assistants for daily support, busy seasons, leave coverage, and permanent roles.',
+      'We match each assistant to your pharmacy software, your prescription volume, and your hours. They come ready to take on intake, counting, labelling, stock, and customer service from their first shift.',
+    ],
+    highlights: [
+      'Prescription intake and patient profile entry',
+      'Counting, packaging, and labelling under pharmacist supervision',
+      'Inventory, ordering, and stock rotation',
+      'Front-counter, phone, and customer service support',
+      'Temporary, contract, and permanent placements',
+    ],
+    roles: ['Pharmacy Assistants', 'Pharmacy Clerks', 'Dispensary Assistants'],
+  },
+  {
     slug: 'patient-care-aides',
     name: 'Patient Care Aides For Family Medicine And Physiotherapy Clinics',
     icon: AccessibilityIcon,
@@ -242,6 +265,33 @@ const SERVICES = [
       'Family medicine and physiotherapy clinic experience',
     ],
     roles: ['Patient Care Aides', 'Physiotherapy Aides', 'Clinic Support Staff'],
+  },
+  {
+    slug: 'clinic-lab-staffing',
+    name: 'Medical Professional Staffing For Clinics And Labs',
+    icon: MicroscopeIcon,
+    body: 'Mediline staffs clinics and laboratories with medical office assistants, lab assistants, phlebotomists, and other allied health professionals for temporary, contract, and permanent roles.',
+    // TODO: replace with a dedicated clinic/lab photo (900x560, webp ≤ 200 KB).
+    image: '/patient-care-aides.jpg',
+    alt: 'Healthcare professional supporting a patient in a clinic',
+    overview: [
+      'Clinics and labs need more than physicians and nurses to run. When the front desk, the collection room, or the lab bench is short, patients wait longer and results come back later. Mediline fills those roles for single shifts, fixed-term contracts, and permanent positions.',
+      'We check credentials and certifications before placement and match each professional to your setting, your systems, and your patient volume, so they can start contributing from day one.',
+    ],
+    highlights: [
+      'Medical office and clinic administration support',
+      'Specimen collection and phlebotomy',
+      'Laboratory assistant and processing support',
+      'Credential and certification verification',
+      'Walk-in clinics, specialist clinics, and community labs',
+    ],
+    roles: [
+      'Medical Office Assistants',
+      'Medical Laboratory Assistants',
+      'Phlebotomists',
+      'ECG Technicians',
+      'Medical Receptionists',
+    ],
   },
   {
     slug: 'care-companions',

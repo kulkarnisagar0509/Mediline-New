@@ -19,6 +19,8 @@ const COLUMNS = [
       { label: 'Personal Care', to: '/services/personal-care' },
       { label: '24/7 Care', to: '/services/24-7-care' },
       { label: 'Pharmacy Staffing', to: '/services/pharmacy-staffing' },
+      { label: 'Pharmacy Assistant Staffing', to: '/services/pharmacy-assistant-staffing' },
+      { label: 'Clinic & Lab Staffing', to: '/services/clinic-lab-staffing' },
       { label: 'Foot Care Nurses & CFCAs', to: '/services/foot-care' },
       { label: 'Dementia Care', to: '/services/dementia-care' },
       { label: 'View All Services →', to: '/services', emphasis: true },
