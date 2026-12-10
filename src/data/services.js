@@ -230,9 +230,8 @@ const SERVICES = [
     name: 'Pharmacy Assistant Staffing',
     icon: TabletsIcon,
     body: 'Pharmacy assistants handle intake, counting, labelling, inventory, and the front counter, so your pharmacists and technicians can keep up with prescriptions and counselling.',
-    // TODO: replace with a dedicated pharmacy-assistant photo (900x560, webp ≤ 200 KB).
-    image: '/pharmacy.jpg',
-    alt: 'Pharmacy assistant working at a pharmacy counter',
+    image: '/pharmacy-assistant.jpg',
+    alt: 'Blister packs of tablets and capsules sorted for dispensing',
     overview: [
       'When the counter is busy, pharmacists and technicians end up doing work an assistant could handle. Mediline places pharmacy assistants for daily support, busy seasons, leave coverage, and permanent roles.',
       'We match each assistant to your pharmacy software, your prescription volume, and your hours. They come ready to take on intake, counting, labelling, stock, and customer service from their first shift.',
@@ -271,9 +270,8 @@ const SERVICES = [
     name: 'Medical Professional Staffing For Clinics And Labs',
     icon: MicroscopeIcon,
     body: 'Mediline staffs clinics and laboratories with medical office assistants, lab assistants, phlebotomists, and other allied health professionals for temporary, contract, and permanent roles.',
-    // TODO: replace with a dedicated clinic/lab photo (900x560, webp ≤ 200 KB).
-    image: '/patient-care-aides.jpg',
-    alt: 'Healthcare professional supporting a patient in a clinic',
+    image: '/clinic-lab.jpg',
+    alt: 'Laboratory professional examining a sample under a microscope',
     overview: [
       'Clinics and labs need more than physicians and nurses to run. When the front desk, the collection room, or the lab bench is short, patients wait longer and results come back later. Mediline fills those roles for single shifts, fixed-term contracts, and permanent positions.',
       'We check credentials and certifications before placement and match each professional to your setting, your systems, and your patient volume, so they can start contributing from day one.',
