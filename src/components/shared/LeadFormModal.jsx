@@ -9,7 +9,7 @@ import useLeadStore from '@/store/useLeadStore'
 const PROMISES = [
   { icon: ClockIcon, text: 'Responds within one business hour.' },
   { icon: ShieldCheckIcon, text: 'No obligation. Reviewed against availability first.' },
-  { icon: PhoneIcon, text: 'Prefer to talk? Call 1 800 555 0123.' },
+  { icon: PhoneIcon, text: 'Prefer to talk? Call +1 365 298 4540.' },
 ]
 
 function FieldError({ message }) {
@@ -285,7 +285,7 @@ export default function LeadFormModal() {
 
                 {serverError && (
                   <p role="alert" className="mt-4 rounded-xl border border-[#f2d5d0] bg-[#fdf3f1] px-4 py-3 text-sm text-[#b0483c]">
-                    We could not submit your request just now. Please try again, or call 1 800 555 0123.
+                    We could not submit your request just now. Please try again, or call +1 365 298 4540.
                   </p>
                 )}
 

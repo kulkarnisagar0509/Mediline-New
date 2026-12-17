@@ -61,18 +61,18 @@ export default function CoverageMap() {
                 </div>
               </div>
 
-              <a href="tel:+18005550123" className="flex items-start gap-3.5 text-[15px] text-body transition-colors duration-200 hover:text-med-blue">
+              <a href="tel:+13652984540" className="flex items-start gap-3.5 text-[15px] text-body transition-colors duration-200 hover:text-med-blue">
                 <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-med-green/10">
                   <PhoneIcon className="size-5 text-med-green-dark" aria-hidden />
                 </span>
-                1 800 555 0123
+                +1 365 298 4540
               </a>
 
-              <a href="mailto:care@mediline.ca" className="flex items-start gap-3.5 text-[15px] text-body transition-colors duration-200 hover:text-med-blue">
+              <a href="mailto:info@mediline.ca" className="flex items-start gap-3.5 text-[15px] text-body transition-colors duration-200 hover:text-med-blue">
                 <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-med-blue/10">
                   <MailIcon className="size-5 text-med-blue" aria-hidden />
                 </span>
-                care@mediline.ca
+                info@mediline.ca
               </a>
 
               <div className="flex items-start gap-3.5 text-[15px] text-body">

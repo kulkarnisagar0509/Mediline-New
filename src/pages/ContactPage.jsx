@@ -52,7 +52,7 @@ export default function ContactPage() {
           <ArrowRightIcon aria-hidden />
         </Button>
         <Button size="lg" variant="glass-light" asChild>
-          <a href="tel:+18005550123">Call 1 800 555 0123</a>
+          <a href="tel:+13652984540">Call +1 365 298 4540</a>
         </Button>
       </PageHero>
 
@@ -69,27 +69,27 @@ export default function ContactPage() {
           <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3 lg:grid-cols-5">
             <a
               data-contact-card
-              href="tel:+18005550123"
+              href="tel:+13652984540"
               className="group flex flex-col items-center rounded-2xl border border-line bg-soft-white p-7 text-center transition-all duration-300 hover:-translate-y-1.5 hover:border-med-blue/30 hover:shadow-lift"
             >
               <span className="flex size-14 items-center justify-center rounded-2xl bg-med-blue/10 transition-colors duration-300 group-hover:bg-med-blue/15">
                 <PhoneIcon className="size-6 text-med-blue" aria-hidden />
               </span>
               <h3 className="mt-4 font-display text-lg font-semibold text-heading">Call Us</h3>
-              <p className="mt-1.5 text-[15px] text-body">1 800 555 0123</p>
+              <p className="mt-1.5 text-[15px] text-body">+1 365 298 4540</p>
               <p className="mt-1 text-sm text-ink-muted">Mon–Fri, 8 AM–8 PM EST</p>
             </a>
 
             <a
               data-contact-card
-              href="mailto:care@mediline.ca"
+              href="mailto:info@mediline.ca"
               className="group flex flex-col items-center rounded-2xl border border-line bg-soft-white p-7 text-center transition-all duration-300 hover:-translate-y-1.5 hover:border-med-blue/30 hover:shadow-lift"
             >
               <span className="flex size-14 items-center justify-center rounded-2xl bg-med-green/10 transition-colors duration-300 group-hover:bg-med-green/15">
                 <MailIcon className="size-6 text-med-green-dark" aria-hidden />
               </span>
               <h3 className="mt-4 font-display text-lg font-semibold text-heading">Email Us</h3>
-              <p className="mt-1.5 text-[15px] text-body">care@mediline.ca</p>
+              <p className="mt-1.5 text-[15px] text-body">info@mediline.ca</p>
               <p className="mt-1 text-sm text-ink-muted">Replies within 1 hour</p>
             </a>
 

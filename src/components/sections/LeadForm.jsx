@@ -9,7 +9,7 @@ import useLeadStore from '@/store/useLeadStore'
 const PROMISES = [
   { icon: ClockIcon, text: 'A recruiter responds within one business hour, 7 days a week.' },
   { icon: ShieldCheckIcon, text: 'No obligation. Every request is reviewed against availability first.' },
-  { icon: PhoneIcon, text: 'Prefer to talk? Call 1 800 555 0123 and speak with a real coordinator.' },
+  { icon: PhoneIcon, text: 'Prefer to talk? Call +1 365 298 4540 and speak with a real coordinator.' },
 ]
 
 function FieldError({ message }) {
@@ -118,11 +118,11 @@ export default function LeadForm() {
           </ul>
 
           <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-line pt-7 text-sm font-medium text-heading">
-            <a href="tel:+18005550123" className="flex items-center gap-2 transition-colors hover:text-med-blue">
-              <PhoneIcon className="size-4 text-med-blue" aria-hidden /> 1 800 555 0123
+            <a href="tel:+13652984540" className="flex items-center gap-2 transition-colors hover:text-med-blue">
+              <PhoneIcon className="size-4 text-med-blue" aria-hidden /> +1 365 298 4540
             </a>
-            <a href="mailto:care@mediline.ca" className="flex items-center gap-2 transition-colors hover:text-med-blue">
-              <MailIcon className="size-4 text-med-blue" aria-hidden /> care@mediline.ca
+            <a href="mailto:info@mediline.ca" className="flex items-center gap-2 transition-colors hover:text-med-blue">
+              <MailIcon className="size-4 text-med-blue" aria-hidden /> info@mediline.ca
             </a>
           </div>
         </aside>
@@ -265,7 +265,7 @@ export default function LeadForm() {
 
                 {serverError && (
                   <p role="alert" className="mt-5 rounded-xl border border-[#f2d5d0] bg-[#fdf3f1] px-4 py-3 text-sm text-[#b0483c]">
-                    We could not submit your request just now. Please try again, or call 1 800 555 0123.
+                    We could not submit your request just now. Please try again, or call +1 365 298 4540.
                   </p>
                 )}
 
