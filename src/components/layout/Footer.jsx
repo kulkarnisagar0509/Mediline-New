@@ -32,7 +32,7 @@ const COLUMNS = [
     items: [
       { icon: 'phone', text: '+1 365 298 4540', href: 'tel:+13652984540' },
       { icon: 'mail', text: 'info@mediline.ca', href: 'mailto:info@mediline.ca' },
-      { icon: 'map', text: 'Port 1.0, 222 Main Street East, North Bay, ON P1B 1B1' },
+      { icon: 'map', text: 'Suite 97, Port North Bay, 222 Main Street East, North Bay, ON P1B 1B1' },
       { icon: 'map', text: '600 Matheson Blvd W, Unit 5, Mississauga, ON L5R 4B8' },
     ],
   },

@@ -117,7 +117,7 @@ export default function ContactPage() {
               <div className="mt-3 grid w-full grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-0 sm:divide-x sm:divide-line">
                 <address className="not-italic sm:px-3">
                   <p className="text-xs font-semibold tracking-wide text-med-green-dark uppercase">North Bay</p>
-                  <p className="mt-1 text-[15px] text-body">Port 1.0</p>
+                  <p className="mt-1 text-[15px] text-body">Suite 97, Port North Bay</p>
                   <p className="text-[15px] text-body">222 Main Street East</p>
                   <p className="mt-0.5 text-sm text-ink-muted">North Bay, ON P1B 1B1</p>
                 </address>
@@ -148,7 +148,7 @@ export default function ContactPage() {
 
           <div className="mt-6 grid gap-6 md:grid-cols-2">
             {[
-              { name: 'North Bay', line1: 'Port 1.0, 222 Main Street East', line2: 'North Bay, ON P1B 1B1, Canada', q: '222 Main Street East, North Bay, ON P1B 1B1, Canada' },
+              { name: 'North Bay', line1: 'Suite 97, Port North Bay, 222 Main Street East', line2: 'North Bay, ON P1B 1B1, Canada', q: '222 Main Street East, North Bay, ON P1B 1B1, Canada' },
               { name: 'Mississauga', line1: '600 Matheson Boulevard West, Unit 5', line2: 'Mississauga, ON L5R 4B8, Canada' },
             ].map((o) => (
               <div key={o.name}>

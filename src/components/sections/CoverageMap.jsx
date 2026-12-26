@@ -50,7 +50,7 @@ export default function CoverageMap() {
                 </span>
                 <div className="flex flex-wrap gap-x-8 gap-y-3 text-[15px] leading-relaxed text-body">
                   <p>
-                    Port 1.0<br />
+                    Suite 97, Port North Bay<br />
                     222 Main Street East<br />
                     North Bay, ON P1B 1B1, Canada
                   </p>
